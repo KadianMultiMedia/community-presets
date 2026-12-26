@@ -1,0 +1,122 @@
+diff --git a/src/libprojectM/MilkdropPreset/PerFrameContext.cpp b/src/libprojectM/MilkdropPreset/PerFrameContext.cpp
+index a408e63..d5e3f4d 100644
+--- a/src/libprojectM/MilkdropPreset/PerFrameContext.cpp
++++ b/src/libprojectM/MilkdropPreset/PerFrameContext.cpp
+@@ -135,7 +135,7 @@ void PerFrameContext::EvaluateInitCode(PresetState& state)
+             std::cerr << "[Preset] Could not compile per-frame INIT code: " << errmsg << "(L" << line << " C" << col << ")" << std::endl;
+         }
+ #endif
+-        throw MilkdropCompileException("Could not compile per-frame init code");
++        (void)0; // tolerate, as MilkDrop does
+     }
+ 
+     projectm_eval_code_execute(initCode);
+@@ -250,7 +250,7 @@ void PerFrameContext::CompilePerFrameCode(const std::string& perFrameCode)
+             std::cerr << "[Preset] Could not compile per-frame code: " << errmsg << "(L" << line << " C" << col << ")" << std::endl;
+         }
+ #endif
+-        throw MilkdropCompileException("Could not compile per-frame code");
++        (void)0; // tolerate, as MilkDrop does
+     }
+ }
+ 
+diff --git a/src/libprojectM/MilkdropPreset/PerPixelContext.cpp b/src/libprojectM/MilkdropPreset/PerPixelContext.cpp
+index 378258d..d39b86a 100644
+--- a/src/libprojectM/MilkdropPreset/PerPixelContext.cpp
++++ b/src/libprojectM/MilkdropPreset/PerPixelContext.cpp
+@@ -116,7 +116,7 @@ void PerPixelContext::CompilePerPixelCode(const std::string& perPixelCode)
+         auto* errmsg = projectm_eval_get_error(perPixelCodeContext, &line, &col);
+         std::cerr << "[Preset] Could not compile per-pixel code: " << errmsg << "(L" << line << " C" << col << ")" << std::endl;
+ #endif
+-        throw MilkdropCompileException("Could not compile per-pixel code");
++        (void)0; // tolerate, as MilkDrop does
+     }
+ }
+ 
+diff --git a/src/libprojectM/MilkdropPreset/ShapePerFrameContext.cpp b/src/libprojectM/MilkdropPreset/ShapePerFrameContext.cpp
+index fe804de..e835df2 100644
+--- a/src/libprojectM/MilkdropPreset/ShapePerFrameContext.cpp
++++ b/src/libprojectM/MilkdropPreset/ShapePerFrameContext.cpp
+@@ -155,7 +155,7 @@ void ShapePerFrameContext::EvaluateInitCode(const std::string& perFrameInitCode,
+             std::cerr << "[Preset] Could not compile custom shape " << shape.m_index << " per-frame INIT code: " << errmsg << "(L" << line << " C" << col << ")" << std::endl;
+         }
+ #endif
+-        throw MilkdropCompileException("Could not compile custom shape " + std::to_string(shape.m_index) + " per-frame init code");
++        (void)0; // tolerate, as MilkDrop does
+     }
+ 
+     projectm_eval_code_execute(initCode);
+@@ -182,7 +182,7 @@ void ShapePerFrameContext::CompilePerFrameCode(const std::string& perFrameCode,
+             std::cerr << "[Preset] Could not compile custom shape " << shape.m_index << " per-frame code: " << errmsg << "(L" << line << " C" << col << ")" << std::endl;
+         }
+ #endif
+-        throw MilkdropCompileException("Could not compile custom shape " + std::to_string(shape.m_index) + " per-frame code");
++        (void)0; // tolerate, as MilkDrop does
+     }
+ }
+ 
+diff --git a/src/libprojectM/MilkdropPreset/WaveformPerFrameContext.cpp b/src/libprojectM/MilkdropPreset/WaveformPerFrameContext.cpp
+index 926a762..ebc563c 100644
+--- a/src/libprojectM/MilkdropPreset/WaveformPerFrameContext.cpp
++++ b/src/libprojectM/MilkdropPreset/WaveformPerFrameContext.cpp
+@@ -116,7 +116,7 @@ void WaveformPerFrameContext::EvaluateInitCode(const std::string& perFrameInitCo
+             std::cerr << "[Preset] Could not compile custom wave " << waveform.m_index << " per-frame INIT code: " << errmsg << "(L" << line << " C" << col << ")" << std::endl;
+         }
+ #endif
+-        throw MilkdropCompileException("Could not compile custom wave " + std::to_string(waveform.m_index) + " per-frame init code");
++        (void)0; // tolerate, as MilkDrop does
+     }
+ 
+     projectm_eval_code_execute(initCode);
+@@ -143,7 +143,7 @@ void WaveformPerFrameContext::CompilePerFrameCode(const std::string& perFrameCod
+             std::cerr << "[Preset] Could not compile custom wave " << waveform.m_index << " per-frame code: " << errmsg << "(L" << line << " C" << col << ")" << std::endl;
+         }
+ #endif
+-        throw MilkdropCompileException("Could not compile custom wave " + std::to_string(waveform.m_index) + " per-frame code");
++        (void)0; // tolerate, as MilkDrop does
+     }
+ }
+ 
+diff --git a/src/libprojectM/MilkdropPreset/WaveformPerPointContext.cpp b/src/libprojectM/MilkdropPreset/WaveformPerPointContext.cpp
+index 5e775dc..b20ca45 100644
+--- a/src/libprojectM/MilkdropPreset/WaveformPerPointContext.cpp
++++ b/src/libprojectM/MilkdropPreset/WaveformPerPointContext.cpp
+@@ -104,7 +104,7 @@ void WaveformPerPointContext::CompilePerPointCode(const std::string& perPointCod
+             std::cerr << "[Preset] Could not compile custom wave " << waveform.m_index << " per-point code: " << errmsg << "(L" << line << " C" << col << ")" << std::endl;
+         }
+ #endif
+-        throw MilkdropCompileException("Could not compile custom wave " + std::to_string(waveform.m_index) + " per-point code");
++        (void)0; // tolerate, as MilkDrop does
+     }
+ }
+ 
+diff --git a/vendor/hlslparser/src/GLSLGenerator.cpp b/vendor/hlslparser/src/GLSLGenerator.cpp
+index c913e82..54cf03d 100644
+--- a/vendor/hlslparser/src/GLSLGenerator.cpp
++++ b/vendor/hlslparser/src/GLSLGenerator.cpp
+@@ -448,6 +448,12 @@ bool GLSLGenerator::Generate(HLSLTree* tree, Target target, Version version, con
+         m_writer.WriteLine(0, "vec2 %s(vec2 x, vec2 y) { return vec2(%s(x.x, y.x), %s(x.y, y.y)); }", m_altMultFunction, m_altMultFunction, m_altMultFunction);
+         m_writer.WriteLine(0, "vec3 %s(vec3 x, vec3 y) { return vec3(%s(x.x, y.x), %s(x.y, y.y), %s(x.z, y.z)); }", m_altMultFunction, m_altMultFunction, m_altMultFunction, m_altMultFunction);
+         m_writer.WriteLine(0, "vec4 %s(vec4 x, vec4 y) { return vec4(%s(x.x, y.x), %s(x.y, y.y), %s(x.z, y.z), %s(x.w, y.w)); }", m_altMultFunction, m_altMultFunction, m_altMultFunction, m_altMultFunction, m_altMultFunction);
++        m_writer.WriteLine(0, "vec2 %s(float x, vec2 y) { return %s(vec2(x), vec2(y)); }", m_altMultFunction, m_altMultFunction);
++        m_writer.WriteLine(0, "vec2 %s(vec2 x, float y) { return %s(vec2(x), vec2(y)); }", m_altMultFunction, m_altMultFunction);
++        m_writer.WriteLine(0, "vec3 %s(float x, vec3 y) { return %s(vec3(x), vec3(y)); }", m_altMultFunction, m_altMultFunction);
++        m_writer.WriteLine(0, "vec3 %s(vec3 x, float y) { return %s(vec3(x), vec3(y)); }", m_altMultFunction, m_altMultFunction);
++        m_writer.WriteLine(0, "vec4 %s(float x, vec4 y) { return %s(vec4(x), vec4(y)); }", m_altMultFunction, m_altMultFunction);
++        m_writer.WriteLine(0, "vec4 %s(vec4 x, float y) { return %s(vec4(x), vec4(y)); }", m_altMultFunction, m_altMultFunction);
+         // For matrix multiplication just perform the multiplication
+         m_writer.WriteLine(0, "mat2 %s(mat2 x, mat2 y) { return x * y; }", m_altMultFunction);
+         m_writer.WriteLine(0, "mat3 %s(mat3 x, mat3 y) { return x * y; }", m_altMultFunction);
+diff --git a/vendor/hlslparser/src/HLSLParser.cpp b/vendor/hlslparser/src/HLSLParser.cpp
+index aaf7300..6a03063 100644
+--- a/vendor/hlslparser/src/HLSLParser.cpp
++++ b/vendor/hlslparser/src/HLSLParser.cpp
+@@ -712,7 +712,7 @@ const int _binaryOpPriority[] =
+     {
+         2, 1, //  &&, ||
+         8, 8, //  +,  -
+-        9, 9, //  *,  /
++        9, 9, 9, //  *,  /, %
+         7, 7, //  <,  >,
+         7, 7, //  <=, >=,
+         6, 6, //  ==, !=

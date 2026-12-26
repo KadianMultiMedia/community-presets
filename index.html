@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Community preset packs</title>
+<meta name="claude:search" content="A download page for MilkDrop visualizer preset packs. Choose a pack, watch any preset play live in the preview window, then download the whole set or only the presets selected with click, shift-click and control-click. Dark, app-like layout with a pack list, a preset picker and a player.">
+<link rel="stylesheet" href="player/style.css">
+</head>
+<body>
+<header>
+  <h1>Community preset packs</h1>
+  <p>For MilkDeck, MilkFarm and anything else that plays MilkDrop presets.</p>
+</header>
+<main>
+  <section id="packs" aria-labelledby="packs-h">
+    <h2 id="packs-h">Packs</h2>
+    <div id="pack-list"><p class="note">Loading the pack list…</p></div>
+  </section>
+
+  <section id="picker" aria-labelledby="pack-name">
+    <div class="pack-head">
+      <h2 id="pack-name">Presets</h2>
+      <p id="pack-about" class="note"></p>
+      <button id="get-all" class="main" disabled>Download whole set</button>
+    </div>
+    <div class="tools">
+      <select id="group" aria-label="Category" hidden></select>
+      <input id="find" type="search" placeholder="Search presets" aria-label="Search presets" autocomplete="off">
+      <button id="all">Select all</button>
+      <button id="none">Clear</button>
+    </div>
+    <div id="list" role="listbox" aria-multiselectable="true" aria-label="Presets" tabindex="0"></div>
+    <div class="foot">
+      <p id="count" aria-live="polite">Nothing selected</p>
+      <button id="get-some" class="main" disabled>Download selected</button>
+      <p class="note" id="hint"></p>
+    </div>
+  </section>
+
+  <section id="preview" aria-labelledby="now">
+    <div id="screen"><p id="screen-note">Loading the preview player…</p></div>
+    <div class="now">
+      <h2 id="now">Preview</h2>
+      <div class="deck">
+        <button id="prev">Previous</button>
+        <button id="play">Pause</button>
+        <button id="next">Next</button>
+        <button id="full">Full screen</button>
+      </div>
+      <p class="note">Previews move to a built-in silent beat. Some presets flash or strobe. In your own software they follow your music, and may look slightly different.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <a href="https://github.com/KadianMultiMedia/community-presets">Library on GitHub</a>
+  <a href="player/LICENSES.txt">Player licences</a>
+</footer>
+<div id="toast" role="status"></div>
+<script src="player/fflate.js"></script>
+<script src="player/projectm.js"></script>
+<script src="player/app.js"></script>
+</body>
+</html>
