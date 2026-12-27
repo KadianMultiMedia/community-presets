@@ -303,6 +303,139 @@ $('get-some').onclick = () => {
   });
 };
 
+/* ---------- Sound the preview follows ---------- */
+
+// source.read(out, at, frames) copies the newest stereo samples and returns
+// how many there were, or 0 while the built-in beat is in use.
+const source = (() => {
+  let ctx = null, left, right, node = null, stream = null, from = 'beat', turn = 0, peak = 0.1;
+  const buf = new Float32Array(2048), music = $('music');
+  let musicNode = null, musicURL = '';
+  const note = t => { $('sound-note').textContent = t; };
+
+  function open() {
+    if (!ctx) {
+      ctx = new (window.AudioContext || window.webkitAudioContext)();
+      left = ctx.createAnalyser(); right = ctx.createAnalyser();
+      left.fftSize = right.fftSize = 2048;
+    }
+    return ctx.resume();
+  }
+  function release() {
+    if (node) node.disconnect();
+    if (stream) for (const t of stream.getTracks()) { t.onended = null; t.stop(); }
+    music.pause();
+    node = stream = null;
+  }
+  function show(name) {
+    from = name;
+    peak = 0.1;
+    for (const b of $('sound').children) b.setAttribute('aria-pressed', b.dataset.from === name);
+    $('tempo').hidden = name !== 'beat';
+    $('live').hidden = name === 'beat';
+    $('input').hidden = name !== 'mic';
+    music.hidden = name !== 'file';
+  }
+  function useBeat(why) { turn++; release(); show('beat'); note(why || ''); }
+
+  function listen(n, channels) {
+    node = n;
+    // A mono input has nothing on its second channel, so use the first twice.
+    const split = ctx.createChannelSplitter(2);
+    n.connect(split);
+    split.connect(left, 0);
+    split.connect(right, channels === 1 ? 0 : 1);
+  }
+  function useStream(s, name, ended) {
+    release();
+    stream = s;
+    const track = s.getAudioTracks()[0];
+    listen(ctx.createMediaStreamSource(new MediaStream([track])), track.getSettings().channelCount || 1);
+    for (const t of s.getTracks()) t.onended = () => useBeat(ended);
+    show(name);
+    note('');
+  }
+
+  async function mic(id) {
+    const mine = ++turn;
+    if (!navigator.mediaDevices?.getUserMedia) { note('This browser does not let the page listen to an input.'); return; }
+    note('Waiting for permission to listen…');
+    const ready = open();
+    try {
+      // The clean-up meant for calls would strip out the music.
+      const s = await navigator.mediaDevices.getUserMedia({ audio: {
+        echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: { ideal: 2 },
+        ...(id && { deviceId: { exact: id } }) } });
+      await ready;
+      if (mine !== turn) { s.getTracks().forEach(t => t.stop()); return; }
+      useStream(s, 'mic', 'That input was disconnected, so the built-in beat is back.');
+      const inputs = (await navigator.mediaDevices.enumerateDevices()).filter(d => d.kind === 'audioinput');
+      const now = s.getAudioTracks()[0].getSettings().deviceId;
+      $('input').replaceChildren(...inputs.map((d, i) => new Option(d.label || 'Input ' + (i + 1), d.deviceId, false, d.deviceId === now)));
+    } catch (e) {
+      if (mine !== turn) return;
+      if (from === 'mic') $('input').value = stream?.getAudioTracks()[0].getSettings().deviceId;
+      note(e.name === 'NotAllowedError' ? 'The microphone is blocked. Allow it for this page in your browser, then try again.'
+        : e.name === 'NotFoundError' ? 'No microphone or audio input was found.' : 'That input could not be opened.');
+    }
+  }
+
+  async function tab() {
+    const mine = ++turn;
+    if (!navigator.mediaDevices?.getDisplayMedia) { note('This browser cannot share sound from a tab. Chrome, Brave and Edge on a computer can.'); return; }
+    note('Pick a tab, and leave its sound switched on in the box that opens.');
+    const ready = open();
+    try {
+      const s = await navigator.mediaDevices.getDisplayMedia({ video: true, systemAudio: 'include',
+        audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+      await ready;
+      const silent = !s.getAudioTracks().length;
+      if (mine !== turn || silent) {
+        s.getTracks().forEach(t => t.stop());
+        if (silent) note('That share came without sound. Try again, pick a tab, and switch on its audio.');
+        return;
+      }
+      useStream(s, 'tab', 'Sharing stopped, so the built-in beat is back.');
+    } catch (e) { if (mine === turn) note(e.name === 'NotAllowedError' ? 'Nothing was shared.' : 'The sound could not be shared.'); }
+  }
+
+  async function file(f) {
+    turn++;
+    release();
+    await open();
+    if (!musicNode) musicNode = ctx.createMediaElementSource(music);
+    if (musicURL) URL.revokeObjectURL(musicURL);
+    music.src = musicURL = URL.createObjectURL(f);
+    listen(musicNode, 2);
+    musicNode.connect(ctx.destination);
+    show('file');
+    note('Playing ' + f.name);
+    music.play().catch(e => { if (e.name === 'NotAllowedError') note('Press play to start ' + f.name); });
+  }
+  music.onerror = () => { if (from === 'file') useBeat('That file could not be played, so the built-in beat is back.'); };
+
+  const start = { beat: () => useBeat(), mic: () => mic(), tab, file: () => $('music-file').click() };
+  for (const b of $('sound').children) b.onclick = () => { player.wake(); start[b.dataset.from](); };
+  $('input').onchange = () => mic($('input').value);
+  $('music-file').onchange = e => { if (e.target.files[0]) file(e.target.files[0]); e.target.value = ''; };
+
+  return { read(out, at, frames) {
+    if (from === 'beat') return 0;
+    const n = Math.min(frames, buf.length), skip = buf.length - n;
+    let top = 0;
+    [left, right].forEach((a, c) => {
+      a.getFloatTimeDomainData(buf);
+      for (let i = 0; i < n; i++) { const v = buf[skip + i]; out[at + 2 * i + c] = v; top = Math.max(top, Math.abs(v)); }
+    });
+    // Lift quiet inputs towards full level, easing back over a few seconds.
+    peak = Math.max(top, peak * Math.pow(0.8, n / ctx.sampleRate), 0.02);
+    const gain = Math.min(16, 0.8 / peak);
+    for (let i = 0; i < 2 * n; i++) out[at + i] *= gain;
+    $('level').firstElementChild.style.transform = 'scaleX(' + Math.min(1, top * gain) + ')';
+    return n;
+  } };
+})();
+
 /* ---------- Preview player: projectM compiled to WebAssembly ---------- */
 
 const isImage = f => /\.(jpe?g|png|bmp|tga|dds)$/i.test(f);
@@ -408,8 +541,10 @@ const player = (() => {
   }
 
   function draw(dt) {
-    const frames = Math.min(MAX, Math.max(1, Math.round(dt * RATE)));
-    synth(m.HEAPF32, pcm >> 2, frames);
+    let frames = Math.min(MAX, Math.max(1, Math.round(dt * RATE)));
+    const heard = source.read(m.HEAPF32, pcm >> 2, frames);
+    if (heard) frames = heard;
+    else synth(m.HEAPF32, pcm >> 2, frames);
     m._pm_pcm(pcm, frames);
     m._pm_frame();
   }

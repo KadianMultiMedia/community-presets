@@ -54,6 +54,13 @@ button:disabled{opacity:.45;cursor:default}
 #screen p:empty{display:none}
 .now{background:var(--panel);padding:16px;display:grid;gap:12px;border-top:1px solid var(--line)}
 .deck{display:flex;flex-wrap:wrap;gap:8px}
+#sound{display:flex;flex-wrap:wrap;gap:8px}
+#sound button[aria-pressed=true]{background:var(--b);border-color:var(--b);color:var(--onfill);font-weight:650}
+#live{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#live select,#live audio{flex:1 1 220px;max-width:420px}
+#level{flex:1 1 80px;max-width:200px;height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+#level i{display:block;height:100%;background:var(--a);transform-origin:left;transform:scaleX(0)}
+#sound-note:empty{display:none}
 #tempo{border:0;margin:0;padding:0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 #tempo legend{float:left;padding:0}
 #tempo div{display:flex}
@@ -76,14 +83,15 @@ button:disabled{opacity:.45;cursor:default}
   #list{flex:none;height:min(60vh,560px)}
 }
 @media(max-width:640px){
-  main{grid-template-columns:minmax(0,1fr);grid-template-areas:"packs" "preview" "picker"}
+  main{grid-template-columns:minmax(0,1fr);grid-template-areas:"packs" "screen" "now" "picker"}
   #packs{max-height:none}
   #pack-list{max-height:216px;overflow-y:auto}
-  #preview{position:sticky;top:0;z-index:2}
-  #screen{flex:none;min-height:0;height:52vw;max-height:38vh}
-  .now{padding:10px 16px;gap:8px}
+  #preview{display:contents}
+  #screen{grid-area:screen;position:sticky;top:0;z-index:2;min-height:0;height:52vw;max-height:38vh}
+  .now{grid-area:now;border:0;padding:10px 16px;gap:8px}
   .now .note{display:none}
   #now{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:16px}
+  #sound button{flex:1 1 40%;padding:8px 6px;font-size:14px}
   .deck{display:grid;grid-template-columns:repeat(4,auto)}
   .deck button{padding:8px 4px;font-size:14px}
 }

@@ -49,6 +49,19 @@
         <button id="next">Next</button>
         <button id="full">Full screen</button>
       </div>
+      <div id="sound" role="group" aria-label="Sound the preview follows">
+        <button data-from="beat" aria-pressed="true">Built-in beat</button>
+        <button data-from="mic" aria-pressed="false">Microphone or input</button>
+        <button data-from="file" aria-pressed="false">Music file</button>
+        <button data-from="tab" aria-pressed="false">Browser tab</button>
+      </div>
+      <input id="music-file" type="file" accept="audio/*,video/mp4" hidden>
+      <div id="live" hidden>
+        <select id="input" aria-label="Audio input" hidden></select>
+        <audio id="music" controls loop hidden></audio>
+        <div id="level" title="Sound level"><i></i></div>
+      </div>
+      <p id="sound-note" role="status"></p>
       <fieldset id="tempo">
         <legend>Tempo, BPM</legend>
         <div>
@@ -58,7 +71,7 @@
         </div>
         <i id="beat" title="Lights on every beat"></i>
       </fieldset>
-      <p class="note">Previews move to a built-in silent beat. Some presets flash or strobe. In your own software they follow your music, and may look slightly different.</p>
+      <p class="note">The built-in beat is silent. Sound you choose here is only used by this page: nothing is recorded or sent. Some presets flash or strobe, and they may look slightly different in your own software.</p>
     </div>
   </section>
 </main>
