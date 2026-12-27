@@ -2,20 +2,22 @@
 
 Preset packs shared by users of MilkFarm, for use with MilkDeck VJ.
 
-**Status: open, with two packs.** Uploading from MilkFarm is not available yet.
+**Status: open, with four packs.** Uploading from MilkFarm is not available yet.
 
 | Pack | Presets | Licence |
 |---|---|---|
 | [VJKiDiKADiAN'S Ultimate MASH UPS !](packs/vjkidikadian-s-ultimate-mash-ups.zip) | 348 | CC0 1.0 (its seven pictures have their own terms) |
 | [MilkDeck Mashups](packs/milkdeck-mashups.zip) | 15 | CC0 1.0 |
+| [Community Set of 622 (wild and normal)](packs/community-set-622.zip) | 622 | Not stated: the authors' own terms |
+| [Community Set of 691](packs/community-set-691.zip) | 691 | Not stated: the authors' own terms |
 
-Both are built from community presets by other authors, who are named in each pack's `PACK.txt`. Those authors' terms were not checked, and they were not asked.
+The two mash-up packs are built from community presets by other authors, who are named in each pack's `PACK.txt`. The two community sets hold other authors' presets unchanged, with the authors named in the file names where the files name them; 621 presets are in both sets. The authors' terms were not checked, and they were not asked.
 
 ## How it works
 
 - `index.json` lists the published packs.
-- Each pack is a zip in `packs/`, with a `LICENSE.txt` and a `PACK.txt` inside.
-- Every pack will be public domain (CC0 1.0) or CC BY 4.0, as marked.
+- Each pack is a zip in `packs/`, with a `PACK.txt` inside, and a `LICENSE.txt` where the pack has a licence.
+- Packs are public domain (CC0 1.0) or CC BY 4.0, as marked, except the two community sets, which come with no licence.
 - Submissions will follow the MilkFarm Preset Submission Agreement.
 
 ## Contact

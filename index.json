@@ -24,6 +24,30 @@
       "sha256": "add5dea45dfa773528c6332aaa6dc4da73583f06e318dd0c2a22911ba6a71b4e",
       "bytes": 55320,
       "added": "2026-12-26"
+    },
+    {
+      "id": "community-set-622",
+      "name": "Community Set of 622 (wild and normal)",
+      "author": "Various MilkDrop authors",
+      "licence": "Not stated: the authors' own terms",
+      "description": "622 community presets by many MilkDrop authors, in two folders: 69 wild and 553 normal. 621 of them are also in the Community Set of 691.",
+      "presets": 622,
+      "url": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/packs/community-set-622.zip",
+      "sha256": "f39479bd25596f514611b248dd53ff36b2e39daf801a41f8ccffdd136a3c2467",
+      "bytes": 1873375,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "community-set-691",
+      "name": "Community Set of 691",
+      "author": "Various MilkDrop authors",
+      "licence": "Not stated: the authors' own terms",
+      "description": "691 community presets by many MilkDrop authors: the set VJKiDiKADiAN'S Ultimate MASH UPS ! was made from.",
+      "presets": 691,
+      "url": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/packs/community-set-691.zip",
+      "sha256": "86d7207d4986d8ae6ee44c8b0b338c6ac1e2b64a79b60bf2a3a322744f138d0d",
+      "bytes": 2017075,
+      "added": "2026-12-26"
     }
   ]
 }
