@@ -309,26 +309,32 @@ const isImage = f => /\.(jpe?g|png|bmp|tga|dds)$/i.test(f);
 
 const player = (() => {
   let m = null, canvas = null, pcm = 0, playing = !calm, loaded = -1, loadedPack = null, last = 0, clock = 0, raf = 0, starting = false;
+  let bpm = 120;
   const say = t => { $('screen-note').textContent = t; };
-  const RATE = 44100, MAX = 2048;
+  const RATE = 44100, MAX = 4410;   // up to a tenth of a second of sound a frame, so slow computers keep the tempo
 
   // A plain four-on-the-floor beat, so that audio-reactive presets move.
+  // Position is counted in beats, so a tempo change carries on from where it is.
   const synth = (() => {
-    let t = 0, ph = 0;
+    let t = 0, ph = 0, beat = 0;
     const notes = [110, 130.8, 98, 146.8];
     return (out, at, frames) => {
       for (let k = 0; k < frames; k++, t++) {
-        const T = t / RATE, bt = T % 0.5, hh = T % 0.25, sn = (T + 0.5) % 1;
+        const T = t / RATE, spb = 60 / bpm;
+        beat += 1 / (spb * RATE);
+        // seconds since the last kick, hi-hat and snare
+        const bt = beat % 1 * spb, hh = beat % 0.5 * spb, sn = (beat + 1) % 2 * spb;
         ph += 2 * Math.PI * (45 + 110 * Math.exp(-bt * 30)) / RATE;
         const kick = 0.7 * Math.exp(-bt * 9) * Math.sin(ph), nz = Math.random() * 2 - 1;
         const hat = (0.18 * Math.exp(-hh * 45) + 0.3 * Math.exp(-sn * 16)) * nz;
-        const f = notes[Math.floor(T / 2) % 4];
+        const f = notes[Math.floor(beat / 4) % 4];
         let mid = 0;
         for (let q = 1; q < 6; q++) mid += 0.09 / q * Math.sin(4 * Math.PI * f * q * T);
-        const lead = 0.12 * Math.sin(2 * Math.PI * f * (4 + Math.floor(T * 4) % 3) * T);
+        const lead = 0.12 * Math.sin(2 * Math.PI * f * (4 + Math.floor(beat * 2) % 3) * T);
         out[at + 2 * k] = kick + hat + mid + lead;
         out[at + 2 * k + 1] = kick + hat * 0.8 + mid - lead * 0.6;
       }
+      $('beat').classList.toggle('hit', beat % 1 < 0.25);
     };
   })();
 
@@ -411,7 +417,7 @@ const player = (() => {
   function tick(now) {
     raf = 0;
     if (!m || !playing) return;
-    try { draw(Math.min(0.045, Math.max(0.001, (now - last) / 1000))); } catch (e) { crash(); return; }
+    try { draw(Math.min(0.1, Math.max(0.001, (now - last) / 1000))); } catch (e) { crash(); return; }
     last = now;
     raf = requestAnimationFrame(tick);
   }
@@ -419,6 +425,10 @@ const player = (() => {
   function setPlaying(on) { playing = on; $('play').textContent = on ? 'Pause' : 'Play'; run(); }
 
   new ResizeObserver(fit).observe($('screen'));
+  for (const r of document.querySelectorAll('[name=bpm]')) {
+    if (r.checked) bpm = +r.value;   // some browsers restore the last choice
+    r.onchange = () => { bpm = +r.value; };
+  }
   $('play').onclick = () => setPlaying(!playing);
   $('play').textContent = playing ? 'Pause' : 'Play';
   if (document.fullscreenEnabled) $('full').onclick = () => $('screen').requestFullscreen().catch(() => toast('Full screen is not available here.'));
