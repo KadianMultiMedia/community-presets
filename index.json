@@ -26,6 +26,18 @@
       "added": "2026-12-26"
     },
     {
+      "id": "vjkidikadian-s-square-mash-ups",
+      "name": "VJKiDiKADiAN'S Square MASH UPS !",
+      "author": "VJ KiD KADiAN",
+      "licence": "CC0-1.0",
+      "description": "200 mash ups on one theme: squares, tiles, cubes and grids.",
+      "presets": 200,
+      "url": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/packs/vjkidikadian-s-square-mash-ups.zip",
+      "sha256": "fa57444446d8aa7e5d29b5d0173b253d8b499fb6a6d4731c60d490db66df465c",
+      "bytes": 624038,
+      "added": "2026-12-26"
+    },
+    {
       "id": "milkdeck-mashups",
       "name": "MilkDeck Mashups",
       "author": "VJ KiD KADiAN",

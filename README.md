@@ -2,12 +2,13 @@
 
 Preset packs shared by users of MilkFarm, for use with MilkDeck VJ.
 
-**Status: open, with five packs.** Uploading from MilkFarm is not available yet.
+**Status: open, with six packs.** Uploading from MilkFarm is not available yet.
 
 | Pack | Presets | Licence |
 |---|---|---|
 | [VJKiDiKADiAN'S Ultimate MASH UPS !](packs/vjkidikadian-s-ultimate-mash-ups.zip) | 348 | CC0 1.0 (its seven pictures have their own terms) |
 | [VJKiDiKADiAN'S CROSS BREED MASH UPS !](packs/vjkidikadian-s-cross-breed-mash-ups.zip) | 200 | CC0 1.0 (its four pictures have their own terms) |
+| [VJKiDiKADiAN'S Square MASH UPS !](packs/vjkidikadian-s-square-mash-ups.zip) | 200 | CC0 1.0 |
 | [MilkDeck Mashups](packs/milkdeck-mashups.zip) | 15 | CC0 1.0 |
 | [Community Set of 622 (wild and normal)](packs/community-set-622.zip) | 622 | Not stated: the authors' own terms |
 | [Community Set of 691](packs/community-set-691.zip) | 691 | Not stated: the authors' own terms |
