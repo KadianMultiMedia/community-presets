@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "vjkidikadian-s-ultimate-mash-ups",
+      "name": "VJKiDiKADiAN'S Ultimate MASH UPS !",
+      "author": "VJ KiD KADiAN",
+      "licence": "CC0-1.0",
+      "description": "348 mash ups made from 691 community presets, sorted into ten categories.",
+      "presets": 348,
+      "url": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/packs/vjkidikadian-s-ultimate-mash-ups.zip",
+      "sha256": "ff0f6dc60b74049ccb9ff83ad5de2db76176b22ed967981f78bb678f5749e959",
+      "bytes": 1381290,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "milkdeck-mashups",
+      "name": "MilkDeck Mashups",
+      "author": "VJ KiD KADiAN",
+      "licence": "CC0-1.0",
+      "description": "15 mash-ups with black backgrounds, with a smart playlist.",
+      "presets": 15,
+      "url": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/packs/milkdeck-mashups.zip",
+      "sha256": "add5dea45dfa773528c6332aaa6dc4da73583f06e318dd0c2a22911ba6a71b4e",
+      "bytes": 55320,
+      "added": "2026-12-26"
+    }
+  ]
+}

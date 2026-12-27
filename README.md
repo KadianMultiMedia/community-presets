@@ -2,12 +2,19 @@
 
 Preset packs shared by users of MilkFarm, for use with MilkDeck VJ.
 
-**Status: being set up.** No packs are published yet, and uploading from MilkFarm is not available yet.
+**Status: open, with two packs.** Uploading from MilkFarm is not available yet.
 
-## How it will work
+| Pack | Presets | Licence |
+|---|---|---|
+| [VJKiDiKADiAN'S Ultimate MASH UPS !](packs/vjkidikadian-s-ultimate-mash-ups.zip) | 348 | CC0 1.0 (its seven pictures have their own terms) |
+| [MilkDeck Mashups](packs/milkdeck-mashups.zip) | 15 | CC0 1.0 |
 
-- `index.json` will list the published packs.
-- Each pack will be a zip attached to a release, with a `LICENSE.txt` inside.
+Both are built from community presets by other authors, who are named in each pack's `PACK.txt`. Those authors' terms were not checked, and they were not asked.
+
+## How it works
+
+- `index.json` lists the published packs.
+- Each pack is a zip in `packs/`, with a `LICENSE.txt` and a `PACK.txt` inside.
 - Every pack will be public domain (CC0 1.0) or CC BY 4.0, as marked.
 - Submissions will follow the MilkFarm Preset Submission Agreement.
 
