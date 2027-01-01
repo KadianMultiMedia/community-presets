@@ -17,7 +17,7 @@ The mash-up packs are built from community presets by other authors, who are nam
 
 ## Controller mappings
 
-Ready-made MIDI mappings for MD-VJ, with a PDF guide for each of 61 controllers: see the [list](mappings/README.md) or the [page](https://kadianmultimedia.github.io/community-presets/mappings.html). MD-VJ reads `mappings/index.json` for its PRE-MAPPED CONTROLLERS card.
+Ready-made MIDI mappings for MD-VJ, with a PDF guide for each of 147 controllers, 87 of them DJ controllers: see the [list](mappings/README.md) or the [page](https://kadianmultimedia.github.io/community-presets/mappings.html). MD-VJ reads `mappings/index.json` for its PRE-MAPPED CONTROLLERS card.
 
 ## How it works
 

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Controller mappings for MD-VJ</title>
-<meta name="description" content="Ready-made MIDI mappings for MD-VJ and a PDF guide for each of 61 controllers, from Akai APC and Korg nano to Novation Launchpad.">
-<meta name="claude:search" content="A download page for MD-VJ controller mappings. Search 61 MIDI controllers, see whether each is ready, needs a check or needs setting up, download its mapping file and open its PDF guide. Ends with advice on using several controllers at once.">
+<meta name="description" content="Ready-made MIDI mappings for MD-VJ and a PDF guide for each of 147 controllers: DJ controllers from Pioneer DJ, Denon DJ, Hercules, Numark and Rane, and MIDI controllers from Akai, Korg and Novation.">
+<meta name="claude:search" content="A download page for MD-VJ controller mappings. Search 147 DJ and MIDI controllers, filter by kind and maker, see whether each is ready, needs a check or needs setting up, download its mapping file and open its PDF guide. Ends with advice on using several controllers at once.">
 <link rel="stylesheet" href="player/style.css">
 <style>
 html,body{height:auto}
@@ -55,6 +55,10 @@ ol,ul{margin:0;padding-left:22px;display:grid;gap:8px}
   <div>
     <div class="tools">
       <input id="find" type="search" placeholder="Search controllers" aria-label="Search controllers" autocomplete="off">
+      <select id="kind" aria-label="Kind">
+        <option value="">DJ and MIDI controllers</option><option value="dj">DJ controllers</option><option value="midi">MIDI controllers</option>
+      </select>
+      <select id="maker" aria-label="Maker"><option value="">Every maker</option></select>
       <select id="state" aria-label="Status">
         <option value="">Every status</option><option>READY</option><option>CHECK</option><option>SET UP</option>
       </select>
@@ -94,15 +98,28 @@ ol,ul{margin:0;padding-left:22px;display:grid;gap:8px}
     </section>
     <section>
       <h2>Quick start posters</h2>
-      <p>Every controller on one page each, to print and keep beside the desk.</p>
+      <p>The MIDI controllers on one page each, to print and keep beside the desk.</p>
       <p><a href="mappings/posters/MD-VJ%20Quick%20Start%20Poster%20Set%20Part%201%20of%202%20v1.1.pdf">Poster set, part 1 (PDF, 4.8 MB)</a></p>
       <p><a href="mappings/posters/MD-VJ%20Quick%20Start%20Poster%20Set%20Part%202%20of%202%20v1.1.pdf">Poster set, part 2 (PDF, 4.4 MB)</a></p>
+      <p>The DJ controllers: wall posters of 40 by 60 inches, and one page each in seven parts.</p>
+      <ul>
+        <li><a href="mappings/posters/MD-VJ%20DJ%20Wall%20Poster%20Hercules%20Numark%20Denon%20DJ%20and%20Rane%20v1.0.pdf">Wall poster, Hercules Numark Denon DJ and Rane (PDF, 4.9 MB)</a></li>
+        <li><a href="mappings/posters/MD-VJ%20DJ%20Wall%20Poster%20Pioneer%20DJ%20and%20AlphaTheta%20v1.0.pdf">Wall poster, Pioneer DJ and AlphaTheta (PDF, 6.6 MB)</a></li>
+        <li><a href="mappings/posters/MD-VJ%20DJ%20Poster%20Set%20Part%201%20of%207%20v1.0.pdf">DJ poster set, part 1 of 7 (PDF, 5.7 MB)</a></li>
+        <li><a href="mappings/posters/MD-VJ%20DJ%20Poster%20Set%20Part%202%20of%207%20v1.0.pdf">DJ poster set, part 2 of 7 (PDF, 5.5 MB)</a></li>
+        <li><a href="mappings/posters/MD-VJ%20DJ%20Poster%20Set%20Part%203%20of%207%20v1.0.pdf">DJ poster set, part 3 of 7 (PDF, 4.5 MB)</a></li>
+        <li><a href="mappings/posters/MD-VJ%20DJ%20Poster%20Set%20Part%204%20of%207%20v1.0.pdf">DJ poster set, part 4 of 7 (PDF, 4.8 MB)</a></li>
+        <li><a href="mappings/posters/MD-VJ%20DJ%20Poster%20Set%20Part%205%20of%207%20v1.0.pdf">DJ poster set, part 5 of 7 (PDF, 2.7 MB)</a></li>
+        <li><a href="mappings/posters/MD-VJ%20DJ%20Poster%20Set%20Part%206%20of%207%20v1.0.pdf">DJ poster set, part 6 of 7 (PDF, 2.4 MB)</a></li>
+        <li><a href="mappings/posters/MD-VJ%20DJ%20Poster%20Set%20Part%207%20of%207%20v1.0.pdf">DJ poster set, part 7 of 7 (PDF, 3.0 MB)</a></li>
+      </ul>
     </section>
   </div>
 </div>
 </main>
 <footer>
   <a href="https://github.com/KadianMultiMedia/community-presets/tree/main/mappings">Mappings on GitHub</a>
+  <span>Most DJ mappings use data from openDJ and are shared under the GPL 2.0 or later; each folder names its source.</span>
   <span>Product names belong to their makers, who have no part in these mappings.</span>
 </footer>
 <script>
@@ -113,8 +130,8 @@ const link = path => path.split('/').map(encodeURIComponent).join('/');
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
 let list = [];
 function draw() {
-  const words = $('find').value.toLowerCase().split(/\s+/).filter(Boolean), state = $('state').value;
-  const some = list.filter(m => (!state || m.status === state) && words.every(w => m.name.toLowerCase().includes(w)));
+  const words = $('find').value.toLowerCase().split(/\s+/).filter(Boolean), state = $('state').value, kind = $('kind').value, maker = $('maker').value;
+  const some = list.filter(m => (!state || m.status === state) && (!kind || m.kind === kind) && (!maker || m.maker === maker) && words.every(w => m.name.toLowerCase().includes(w)));
   $('count').textContent = some.length === list.length ? list.length + ' controllers' : some.length + ' of ' + list.length + ' controllers';
   $('rows').replaceChildren(...some.map(m => {
     const tr = el('tr'), name = el('td'), st = el('td'), files = el('td');
@@ -129,9 +146,12 @@ function draw() {
   }));
   if (!some.length) { const tr = el('tr'); tr.append(el('td', '', 'No controller matches.')); $('rows').append(tr); }
 }
-fetch('mappings/index.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { list = d.mappings; draw(); })
+fetch('mappings/index.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { list = d.mappings;
+  for (const k of [...new Set(list.map(m => m.maker))].sort((a, b) => a.localeCompare(b))) $('maker').append(el('option', '', k));
+  if (location.hash === '#dj') $('kind').value = 'dj';
+  draw(); })
   .catch(() => { $('rows').replaceChildren(el('tr')); $('rows').firstChild.append(el('td', '', 'The list could not be loaded. Reload the page to try again.')); });
-$('find').oninput = $('state').onchange = draw;
+$('find').oninput = $('state').onchange = $('kind').onchange = $('maker').onchange = draw;
 </script>
 </body>
 </html>
