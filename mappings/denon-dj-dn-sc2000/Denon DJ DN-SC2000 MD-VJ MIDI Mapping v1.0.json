@@ -1,0 +1,339 @@
+{
+  "format": "MilkDeck MIDI settings",
+  "version": 1,
+  "saved": "2027-01-01T12:00:00Z",
+  "midi": [
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 18,
+      "target": "reset:deckA.opacity"
+    },
+    {
+      "kind": "cc",
+      "channel": 0,
+      "number": 86,
+      "target": "deckA.opacity"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 19,
+      "target": "reset:deckB.opacity"
+    },
+    {
+      "kind": "cc",
+      "channel": 0,
+      "number": 87,
+      "target": "deckB.opacity"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 20,
+      "target": "mix.cut"
+    },
+    {
+      "kind": "cc",
+      "channel": 0,
+      "number": 88,
+      "target": "mix.crossfader"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 40,
+      "target": "pre.gridDown"
+    },
+    {
+      "kind": "cc",
+      "channel": 0,
+      "number": 84,
+      "target": "pre.gridScroll"
+    },
+    {
+      "kind": "cc",
+      "channel": 0,
+      "number": 93,
+      "target": "deckA.speed"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 86,
+      "target": "deckB.next"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 3,
+      "target": "fx.strobeLatch"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 48,
+      "target": "deckA.rand"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 41,
+      "target": "deckB.rand"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 6,
+      "target": "fx.blackoutLatch"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 107,
+      "target": "tempo.tap"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 55,
+      "target": "deckA.randColour"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 57,
+      "target": "deckB.randColour"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 105,
+      "target": "isf.A1.on"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 29,
+      "target": "isf.B1.on"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 106,
+      "target": "fx.invert"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 13,
+      "target": "auto.on"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 12,
+      "target": "deckA.mirrorH"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 17,
+      "target": "deckB.mirrorH"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 16,
+      "target": "deckA.tile.on"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 66,
+      "target": "mix.fade"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 67,
+      "target": "deckA.next"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 23,
+      "target": "isf.A2.on"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 24,
+      "target": "isf.A3.on"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 25,
+      "target": "isf.A4.on"
+    },
+    {
+      "kind": "note",
+      "channel": 0,
+      "number": 32,
+      "target": "deckA.reverse.frameHold"
+    }
+  ],
+  "data": {
+    "audio": {},
+    "settings": {
+      "pre.gridScroll": {
+        "inverse": false,
+        "endless": true,
+        "onRise": true,
+        "onFall": false,
+        "echo": false,
+        "echoNote": 36,
+        "echoValue": 127,
+        "echoChannel": 1,
+        "echoDevice": "",
+        "random": false,
+        "flip": true,
+        "smooth": 0,
+        "thresholdMode": false,
+        "thrScale": false,
+        "smoothOut": false,
+        "beatDivision": 2,
+        "posBars": 4,
+        "posBar": 1,
+        "posBeat": 1,
+        "gate": 0.5,
+        "ramp": false,
+        "wave": 0,
+        "accentGate": 0.25,
+        "curve": 0,
+        "midiSmooth": 0,
+        "inLo": 0,
+        "inHi": 127,
+        "pickup": false,
+        "hold": false,
+        "velMin": 0,
+        "switchAt": 64
+      }
+    },
+    "beat": [],
+    "accents": {}
+  },
+  "padLaunch": {
+    "ranges": [
+      {
+        "on": false,
+        "from": 36,
+        "to": 51,
+        "channel": 0,
+        "variableVelocity": false,
+        "velocity": 127,
+        "sendNotes": false,
+        "sendNoteOffs": true,
+        "mutexOff": false,
+        "offVelocity": 0,
+        "transpose": true,
+        "fixGrid": true,
+        "bottomFirst": false,
+        "rows": 4,
+        "cols": 4,
+        "offX": 0,
+        "offY": 0,
+        "target": 0,
+        "ignoreSelected": true,
+        "lights": {
+          "on": false,
+          "blinkMs": 300,
+          "empty": {
+            "mode": 0,
+            "value": 0,
+            "blinkValue": 0
+          },
+          "filled": {
+            "mode": 1,
+            "value": 127,
+            "blinkValue": 0
+          },
+          "deckA": {
+            "mode": 1,
+            "value": 127,
+            "blinkValue": 0
+          },
+          "deckB": {
+            "mode": 1,
+            "value": 127,
+            "blinkValue": 0
+          },
+          "useSwitch": false,
+          "switchLook": {
+            "mode": 2,
+            "value": 127,
+            "blinkValue": 0
+          },
+          "noteOffs": true,
+          "offVelocity": 0
+        }
+      },
+      {
+        "on": false,
+        "from": 36,
+        "to": 51,
+        "channel": 0,
+        "variableVelocity": false,
+        "velocity": 127,
+        "sendNotes": false,
+        "sendNoteOffs": true,
+        "mutexOff": false,
+        "offVelocity": 0,
+        "transpose": true,
+        "fixGrid": true,
+        "bottomFirst": false,
+        "rows": 4,
+        "cols": 4,
+        "offX": 0,
+        "offY": 0,
+        "target": 1,
+        "ignoreSelected": true,
+        "lights": {
+          "on": false,
+          "blinkMs": 300,
+          "empty": {
+            "mode": 0,
+            "value": 0,
+            "blinkValue": 0
+          },
+          "filled": {
+            "mode": 1,
+            "value": 127,
+            "blinkValue": 0
+          },
+          "deckA": {
+            "mode": 1,
+            "value": 127,
+            "blinkValue": 0
+          },
+          "deckB": {
+            "mode": 1,
+            "value": 127,
+            "blinkValue": 0
+          },
+          "useSwitch": false,
+          "switchLook": {
+            "mode": 2,
+            "value": 127,
+            "blinkValue": 0
+          },
+          "noteOffs": true,
+          "offVelocity": 0
+        }
+      }
+    ],
+    "secondBank": false,
+    "outDevice": ""
+  }
+}
