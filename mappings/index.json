@@ -1285,6 +1285,28 @@
    "added": "2027-01-01"
   },
   {
+   "id": "samson-conspiracy",
+   "name": "Samson Conspiracy",
+   "maker": "Samson",
+   "version": "1.0",
+   "status": "SET UP",
+   "lights": "no",
+   "controls": 45,
+   "launchingPads": true,
+   "channels": [
+    1
+   ],
+   "file": "mappings/samson-conspiracy/Samson Conspiracy MD-VJ MIDI Mapping v1.0.json",
+   "url": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/samson-conspiracy/Samson%20Conspiracy%20MD-VJ%20MIDI%20Mapping%20v1.0.json",
+   "sha256": "3ba0b869e6f267e8a54f0cf1c301065b7ff09564964415d45543e325a8aa283c",
+   "bytes": 6118,
+   "guide": "mappings/samson-conspiracy/MD-VJ Samson Conspiracy User Guide v1.0.pdf",
+   "guideUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/samson-conspiracy/MD-VJ%20Samson%20Conspiracy%20User%20Guide%20v1.0.pdf",
+   "guideSha256": "c5b4e1b62d72e5e3a9af4e22ccbaff146a0c1dbe40c6d6f9a5697d121f2608d6",
+   "guideBytes": 1129803,
+   "added": "2027-01-01"
+  },
+  {
    "id": "serato-slab",
    "name": "Serato SLAB",
    "maker": "Serato",

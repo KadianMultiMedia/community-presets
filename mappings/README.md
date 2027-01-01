@@ -65,6 +65,7 @@ For MD-VJ 1.3.1 or later. One folder per controller: the mapping file (`.json`) 
 | OXI Instruments E16 | SET UP | yes | [mapping](oxi-instruments-e16/OXI%20Instruments%20E16%20MD-VJ%20MIDI%20Mapping%20v1.0.json) | [PDF](oxi-instruments-e16/MD-VJ%20OXI%20Instruments%20E16%20User%20Guide%20v1.0.pdf) |
 | Polyend Keys | SET UP | no | [mapping](polyend-keys/Polyend%20Keys%20MD-VJ%20MIDI%20Mapping%20v1.0.json) | [PDF](polyend-keys/MD-VJ%20Polyend%20Keys%20User%20Guide%20v1.0.pdf) |
 | Reloop Keypad Pro | SET UP | yes | [mapping](reloop-keypad-pro/Reloop%20Keypad%20Pro%20MD-VJ%20MIDI%20Mapping%20v1.0.json) | [PDF](reloop-keypad-pro/MD-VJ%20Reloop%20Keypad%20Pro%20User%20Guide%20v1.0.pdf) |
+| Samson Conspiracy | SET UP | no | [mapping](samson-conspiracy/Samson%20Conspiracy%20MD-VJ%20MIDI%20Mapping%20v1.0.json) | [PDF](samson-conspiracy/MD-VJ%20Samson%20Conspiracy%20User%20Guide%20v1.0.pdf) |
 | Serato SLAB | READY | yes | [mapping](serato-slab/Serato%20SLAB%20MD-VJ%20MIDI%20Mapping%20v1.0.json) | [PDF](serato-slab/MD-VJ%20Serato%20SLAB%20User%20Guide%20v1.0.pdf) |
 | SHIK S32 | SET UP | no | [mapping](shik-s32/SHIK%20S32%20MD-VJ%20MIDI%20Mapping%20v1.0.json) | [PDF](shik-s32/MD-VJ%20SHIK%20S32%20User%20Guide%20v1.0.pdf) |
 | Velours Devices KARL | SET UP | yes | [mapping](velours-devices-karl/Velours%20Devices%20KARL%20MD-VJ%20MIDI%20Mapping%20v1.0.json) | [PDF](velours-devices-karl/MD-VJ%20Velours%20Devices%20KARL%20User%20Guide%20v1.0.pdf) |
