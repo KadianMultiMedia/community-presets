@@ -575,6 +575,29 @@
    "kind": "midi"
   },
   {
+   "id": "bitchboy",
+   "name": "BitchBoy",
+   "maker": "Block System",
+   "version": "1.0",
+   "status": "CHECK",
+   "lights": "yes",
+   "controls": 37,
+   "launchingPads": true,
+   "channels": [
+    1
+   ],
+   "file": "mappings/bitchboy/BitchBoy MD-VJ MIDI Mapping v1.0.json",
+   "url": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/bitchboy/BitchBoy%20MD-VJ%20MIDI%20Mapping%20v1.0.json",
+   "sha256": "51e75e743768a614991b2aeb399510d9ea2d7c6e44bfd9d285192fd669189d58",
+   "bytes": 5398,
+   "guide": "mappings/bitchboy/MD-VJ BitchBoy User Guide v1.0.pdf",
+   "guideUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/bitchboy/MD-VJ%20BitchBoy%20User%20Guide%20v1.0.pdf",
+   "guideSha256": "0604a79a1fbf53b38cc21c24d4bad26068ee93b94d45244308d7887eb4c0fea9",
+   "guideBytes": 1077501,
+   "added": "2027-01-01",
+   "kind": "midi"
+  },
+  {
    "id": "denon-dj-dn-sc2000",
    "name": "Denon DJ DN-SC2000",
    "maker": "Denon DJ",
