@@ -137,10 +137,11 @@ function draw() {
     const tr = el('tr'), name = el('td'), st = el('td'), files = el('td');
     name.append(el('b', '', m.name), el('small', '', m.controls + ' controls' + (m.launchingPads ? ', plus pads that launch presets' : '')));
     st.append(el('span', 'state' + (m.status === 'CHECK' ? ' check' : m.status === 'SET UP' ? ' setup' : ''), m.status));
-    const map = el('a', 'main', 'Mapping'), guide = el('a', '', 'Guide (PDF)');
+    const map = el('a', 'main', 'Mapping'), guide = el('a', '', 'Guide (PDF)'), quick = el('a', '', 'Quick start (picture)');
     map.href = link(m.file); map.download = m.file.split('/').pop(); map.title = size(m.bytes); map.setAttribute('aria-label', 'Download the mapping for ' + m.name);
     guide.href = link(m.guide); guide.title = size(m.guideBytes); guide.setAttribute('aria-label', 'PDF guide for ' + m.name);
-    files.append(map, guide);
+    quick.href = link(m.picture); quick.target = '_blank'; quick.title = size(m.pictureBytes); quick.setAttribute('aria-label', 'Quick start picture for ' + m.name);
+    files.append(map, guide, quick);
     tr.append(name, st, el('td', 'lights', m.lights === 'yes' ? 'Yes' : m.lights === 'no' ? 'No' : 'Launching pads only'), files);
     return tr;
   }));

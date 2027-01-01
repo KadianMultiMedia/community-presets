@@ -23,7 +23,11 @@
    "guideSha256": "273d726a4cd4199a5ece3357d7306092e25418d7231e48afde58100513e99941",
    "guideBytes": 1587325,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-apc-key-25/Akai APC Key 25 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-apc-key-25/Akai%20APC%20Key%2025%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "8617b45eb980b637c46799cdb23ed75f10ce708805e137f7425023292f9079e5",
+   "pictureBytes": 329027
   },
   {
    "id": "akai-apc-key-25-mk2",
@@ -46,7 +50,11 @@
    "guideSha256": "f7d72f9bea8592f18fec0e01f27f5475bb9d62e180f3aad57dfb47ec4ae240be",
    "guideBytes": 1587455,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-apc-key-25-mk2/Akai APC Key 25 mk2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-apc-key-25-mk2/Akai%20APC%20Key%2025%20mk2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "a98404075631c3e85625546f36abd44014dfc9f18b83e54f2ffce7353c2df568",
+   "pictureBytes": 330837
   },
   {
    "id": "akai-apc-mini",
@@ -69,7 +77,11 @@
    "guideSha256": "8686736c9853163d4698efcfe29c30bd9f09593e209795ade7466ae0fa9b3295",
    "guideBytes": 1736456,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-apc-mini/Akai APC mini MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-apc-mini/Akai%20APC%20mini%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "1b4344dffd5c25d10762c691e0d35207bce18d7fc2296b2943abfc9072ad15f8",
+   "pictureBytes": 328684
   },
   {
    "id": "akai-apc-mini-mk2",
@@ -92,7 +104,11 @@
    "guideSha256": "fb3acd1ad1d1ef1a5a3626029c4d9e8be8b88c570871f4cc516c94ab49299aab",
    "guideBytes": 1617800,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-apc-mini-mk2/Akai APC mini mk2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-apc-mini-mk2/Akai%20APC%20mini%20mk2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "3e27e9fc8e300634f6115587af4f3bc355d538ae72c03bf5954c3da149fbc35e",
+   "pictureBytes": 353663
   },
   {
    "id": "akai-apc20",
@@ -122,7 +138,11 @@
    "guideSha256": "d8d22ea50373b70e59c936a01dec76976055192de81a011ca66a0f8d36cf5ad5",
    "guideBytes": 2473026,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-apc20/Akai APC20 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-apc20/Akai%20APC20%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "11c3055d27b418439ad3bb0d47edd34091b798a63e0afb232f402cad8735fec2",
+   "pictureBytes": 334885
   },
   {
    "id": "akai-apc40",
@@ -152,7 +172,11 @@
    "guideSha256": "1fb62b2eff42dd8bd4c9a6a6774cc0b1209d1acf17772d639ac834f0139a5af3",
    "guideBytes": 3315887,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-apc40/Akai APC40 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-apc40/Akai%20APC40%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "04f1dafdb2ba00cbb912e066c3c31b3b3b8601190eb3cfde1674599a68bbadd4",
+   "pictureBytes": 446791
   },
   {
    "id": "akai-apc40-mkii",
@@ -182,7 +206,11 @@
    "guideSha256": "fefa17421b40c41235cdd69f42c6a33db134399ede27f249f4329b69a8ac2a08",
    "guideBytes": 3161076,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-apc40-mkii/Akai APC40 mkII MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-apc40-mkii/Akai%20APC40%20mkII%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "aeddb216723a519d2aa71082881d567fadf3d5f198fbe5fd76cdfb6e0edb8176",
+   "pictureBytes": 447734
   },
   {
    "id": "akai-apc64",
@@ -205,7 +233,11 @@
    "guideSha256": "02b09f0d8a340c4bbd71d0192c84848b177030720e0c901c61bb2c6e6a5a85d3",
    "guideBytes": 2152719,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-apc64/Akai APC64 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-apc64/Akai%20APC64%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "9a7fea96116086da6376c5f53e79c92c428cbe4affc50b7ca22bfddf4ec6d0cd",
+   "pictureBytes": 410243
   },
   {
    "id": "akai-lpd8-mk2",
@@ -228,7 +260,11 @@
    "guideSha256": "78668555a66680316da86f679bb6b2b3d56acdd50364e20e93102f1b0e2fe03e",
    "guideBytes": 822304,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-lpd8-mk2/Akai LPD8 mk2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-lpd8-mk2/Akai%20LPD8%20mk2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "aabe1e81bacc82b6095c34d9356cdece6eb8a35708ddf1a2c32c84d6096a5d29",
+   "pictureBytes": 175224
   },
   {
    "id": "akai-midimix",
@@ -251,7 +287,11 @@
    "guideSha256": "c7d1853e943a6df7b24bdbddcafb8a532f23cde22f8ec088d1b56c9960798433",
    "guideBytes": 1188922,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-midimix/Akai MIDImix MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-midimix/Akai%20MIDImix%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "ae96f5467004e21189cee933ce3a1cfbadf28ff779097fb7037d50594aecf783",
+   "pictureBytes": 256542
   },
   {
    "id": "akai-mpk-mini-iv",
@@ -274,7 +314,11 @@
    "guideSha256": "61d9768108fe8f318e1ebedadb4773e49f720f16eafcded0c95b0e1e33ba4afa",
    "guideBytes": 1347297,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-mpk-mini-iv/Akai MPK mini IV MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-mpk-mini-iv/Akai%20MPK%20mini%20IV%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "bc59929ceddc21663ab9ebba5a987d22ee992434cf20f33bf8184eb309aa1ae9",
+   "pictureBytes": 296891
   },
   {
    "id": "akai-mpk-mini-plus-ii",
@@ -297,7 +341,11 @@
    "guideSha256": "a2e50e061807810e34a00c96269821ed979ca47e0a8a7867064408aab9ee445c",
    "guideBytes": 1480770,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/akai-mpk-mini-plus-ii/Akai MPK mini Plus II MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/akai-mpk-mini-plus-ii/Akai%20MPK%20mini%20Plus%20II%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "7865e944ebc8265c6052aa3555062db59645522c49d0e598822debab53920784",
+   "pictureBytes": 287420
   },
   {
    "id": "allen-and-heath-xone-k3",
@@ -320,7 +368,11 @@
    "guideSha256": "e529f56cbe57fa72d912007d7c647a6d9493a1242a6a8f4401aeface15537f06",
    "guideBytes": 1589233,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/allen-and-heath-xone-k3/Allen and Heath Xone K3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/allen-and-heath-xone-k3/Allen%20and%20Heath%20Xone%20K3%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "28cdf5cd154e7ffb489bfc5fb9d4f2fb89b77c0c4537c6f836e8be0a859bfa36",
+   "pictureBytes": 216965
   },
   {
    "id": "alphatheta-ddj-grv6",
@@ -351,7 +403,11 @@
    "guideBytes": 4161918,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/alphatheta-ddj-grv6/AlphaTheta DDJ-GRV6 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/alphatheta-ddj-grv6/AlphaTheta%20DDJ-GRV6%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "31b64029456c2992c97563a6baf0e833687cfa280362eaceb7be321daabd2d92",
+   "pictureBytes": 411299
   },
   {
    "id": "alphatheta-omnis-duo",
@@ -381,7 +437,11 @@
    "guideBytes": 2149248,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/alphatheta-omnis-duo/AlphaTheta OMNIS-DUO MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/alphatheta-omnis-duo/AlphaTheta%20OMNIS-DUO%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "5e13b7f0880baeaf0370517b7f79fce30e89f46bf07bb577ab68b83ced9238f9",
+   "pictureBytes": 314197
   },
   {
    "id": "alphatheta-xdj-az",
@@ -411,7 +471,11 @@
    "guideBytes": 3389829,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/alphatheta-xdj-az/AlphaTheta XDJ-AZ MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/alphatheta-xdj-az/AlphaTheta%20XDJ-AZ%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "3aeeef136fb7d3f9f818b37167cc0f11579059e836f29c54f717a19ec4af798f",
+   "pictureBytes": 429623
   },
   {
    "id": "arturia-keylab-mk3",
@@ -434,7 +498,11 @@
    "guideSha256": "25fec40b56c7bfadde40d23c2a604370f93e36b347b48d921d9214c7ab8cf080",
    "guideBytes": 1402429,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/arturia-keylab-mk3/Arturia KeyLab mk3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/arturia-keylab-mk3/Arturia%20KeyLab%20mk3%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "be412d9d4e6aa08293fd7b4cb397b998c7a667f243db52222bb304597ac7c451",
+   "pictureBytes": 291884
   },
   {
    "id": "arturia-keystep-37-mk2",
@@ -457,7 +525,11 @@
    "guideSha256": "bfff975a16cb3711bdb40f0ff4ba9a5bc45b6bac148cf8479960ae4f9579c426",
    "guideBytes": 703184,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/arturia-keystep-37-mk2/Arturia KeyStep 37 mk2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/arturia-keystep-37-mk2/Arturia%20KeyStep%2037%20mk2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "e1036b58f2a065bdd09fd2a400f6926d012d49265e95b7de93cc6bfff1374f7a",
+   "pictureBytes": 220450
   },
   {
    "id": "arturia-keystep-mk2",
@@ -480,7 +552,11 @@
    "guideSha256": "ae45e2c606adf66764985d9d973e149947874c845d90cd17fd8fdf571fa436e1",
    "guideBytes": 624225,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/arturia-keystep-mk2/Arturia KeyStep mk2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/arturia-keystep-mk2/Arturia%20KeyStep%20mk2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "6e66b14b3192b527e973410f71cd522876b99380d61a3a7cfc81cc45f5c900a5",
+   "pictureBytes": 199236
   },
   {
    "id": "arturia-minilab-37",
@@ -503,7 +579,11 @@
    "guideSha256": "f3578eeeee1d967a29ab31f071b7896b3a8724b5169e827b32ce1ddb46ab6c93",
    "guideBytes": 1345389,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/arturia-minilab-37/Arturia MiniLab 37 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/arturia-minilab-37/Arturia%20MiniLab%2037%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "3523277feddc27f548c26366fd45194f01aba51c18d50b5228f84cbd209baf0a",
+   "pictureBytes": 282151
   },
   {
    "id": "behringer-aq64l",
@@ -526,7 +606,11 @@
    "guideSha256": "b6b8eeb559e75c082f882333c5c6e014290560bdfb984cad0f0d72b919c3eb00",
    "guideBytes": 1534852,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/behringer-aq64l/Behringer AQ64L MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/behringer-aq64l/Behringer%20AQ64L%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "1496ceedc357e0b6f1b18f800190dec66c67386d0fbc6a548c7c60f0d15eeb79",
+   "pictureBytes": 386440
   },
   {
    "id": "behringer-bcr32",
@@ -549,7 +633,11 @@
    "guideSha256": "6f0e2d6dd032760873a39966fedfa6d3651f0bfdf96920dc703beb44c02102df",
    "guideBytes": 2019166,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/behringer-bcr32/Behringer BCR32 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/behringer-bcr32/Behringer%20BCR32%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "cb69fac664e4df16f62a8aed4bf8464cff70b7f3727ec8e542556456817aaaf8",
+   "pictureBytes": 405579
   },
   {
    "id": "behringer-x-touch-mini",
@@ -572,7 +660,11 @@
    "guideSha256": "0f2893fb520bfdc9c5aa4c1b60e2311fb6e375ca5e4fe7636fb6a8ec19690c24",
    "guideBytes": 1595957,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/behringer-x-touch-mini/Behringer X-Touch Mini MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/behringer-x-touch-mini/Behringer%20X-Touch%20Mini%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "ebb2df3650d053ac98fc402611ea0f6d656c667cf2e1a0b72925a6b2e95d65dd",
+   "pictureBytes": 331611
   },
   {
    "id": "bitchboy",
@@ -595,7 +687,11 @@
    "guideSha256": "0604a79a1fbf53b38cc21c24d4bad26068ee93b94d45244308d7887eb4c0fea9",
    "guideBytes": 1077501,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/bitchboy/BitchBoy MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/bitchboy/BitchBoy%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "353ad702152958f97591e8687bfece05e2b3348ac8efd795239967e27ca538b7",
+   "pictureBytes": 295577
   },
   {
    "id": "denon-dj-dn-sc2000",
@@ -619,7 +715,11 @@
    "guideBytes": 1305192,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/denon-dj-dn-sc2000/Denon DJ DN-SC2000 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/denon-dj-dn-sc2000/Denon%20DJ%20DN-SC2000%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "1ae5d1ca78114795b3e838e364e16cdc84d45ee01ff714f0abd670d81322dd5a",
+   "pictureBytes": 171213
   },
   {
    "id": "denon-dj-lc6000-prime",
@@ -643,7 +743,11 @@
    "guideBytes": 1369174,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "Apache-2.0"
+   "licence": "Apache-2.0",
+   "picture": "mappings/denon-dj-lc6000-prime/Denon DJ LC6000 PRIME MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/denon-dj-lc6000-prime/Denon%20DJ%20LC6000%20PRIME%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "38c7fc71d79f26b2658681b06e0ceab5a9373614cd21e43ba9bd81db35c3b439",
+   "pictureBytes": 202334
   },
   {
    "id": "denon-dj-mc3000",
@@ -668,7 +772,11 @@
    "guideBytes": 2237235,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/denon-dj-mc3000/Denon DJ MC3000 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/denon-dj-mc3000/Denon%20DJ%20MC3000%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "53d44956b11c8b39893c9d48470405957d6cf2dddc68340873b14bb986bc52c3",
+   "pictureBytes": 300092
   },
   {
    "id": "denon-dj-mc4000",
@@ -698,7 +806,11 @@
    "guideBytes": 2632667,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/denon-dj-mc4000/Denon DJ MC4000 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/denon-dj-mc4000/Denon%20DJ%20MC4000%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "ead6fa6ab2daa58ab248905b3d297260ab6a37e5584098718de8eb3235b80ffc",
+   "pictureBytes": 327567
   },
   {
    "id": "denon-dj-mc6000mk2",
@@ -723,7 +835,11 @@
    "guideBytes": 2905567,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/denon-dj-mc6000mk2/Denon DJ MC6000MK2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/denon-dj-mc6000mk2/Denon%20DJ%20MC6000MK2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "1a57a2f2bb3c443877a18229f9671629a306694dbb992f3eb5be7ef3b593d2c1",
+   "pictureBytes": 365797
   },
   {
    "id": "denon-dj-mc7000",
@@ -755,7 +871,11 @@
    "guideBytes": 3154543,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/denon-dj-mc7000/Denon DJ MC7000 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/denon-dj-mc7000/Denon%20DJ%20MC7000%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "a8b24d70195b497ef350cbd8d4e388386264464ba3bed9186c0622bd1e2c2516",
+   "pictureBytes": 389858
   },
   {
    "id": "denon-dj-prime-4",
@@ -787,7 +907,11 @@
    "guideBytes": 3129762,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/denon-dj-prime-4/Denon DJ PRIME 4 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/denon-dj-prime-4/Denon%20DJ%20PRIME%204%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "50ab567d2884540ed22ef6f0d7ce05166b06cb75bc9a7d2c9a36a133def6d645",
+   "pictureBytes": 348055
   },
   {
    "id": "denon-dj-prime-go",
@@ -815,7 +939,11 @@
    "guideBytes": 1660854,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/denon-dj-prime-go/Denon DJ PRIME GO MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/denon-dj-prime-go/Denon%20DJ%20PRIME%20GO%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "213a37deabd6fb755b04322d43e72e03b27a5188dfba7d514f9acab22ebc5cd5",
+   "pictureBytes": 263649
   },
   {
    "id": "denon-dj-sc-live-4",
@@ -845,7 +973,11 @@
    "guideBytes": 3003781,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/denon-dj-sc-live-4/Denon DJ SC LIVE 4 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/denon-dj-sc-live-4/Denon%20DJ%20SC%20LIVE%204%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "20226e7906e34cad5a5c6a4432e1d35374b9994db49453ba65d501e527f0c463",
+   "pictureBytes": 339603
   },
   {
    "id": "dj-techtools-midi-fighter-64",
@@ -868,7 +1000,11 @@
    "guideSha256": "689cd5bc97354671de203d3c966dc25dd6eb2f123d182e702583fe33689404ef",
    "guideBytes": 1121412,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/dj-techtools-midi-fighter-64/DJ TechTools Midi Fighter 64 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/dj-techtools-midi-fighter-64/DJ%20TechTools%20Midi%20Fighter%2064%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "e93f45312742fee0ecc1de61bb940fbaddb635a3382240bc15c8de05284908a1",
+   "pictureBytes": 323989
   },
   {
    "id": "dj-techtools-midi-fighter-twister",
@@ -892,7 +1028,11 @@
    "guideSha256": "a36c9082b5a74dbf547a991f1fd253ba1b12d4edea35477bf8755f062a1ac489",
    "guideBytes": 3202627,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/dj-techtools-midi-fighter-twister/DJ TechTools Midi Fighter Twister MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/dj-techtools-midi-fighter-twister/DJ%20TechTools%20Midi%20Fighter%20Twister%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "9872014d6012bb5e4377f7145d98edbf1c72372fa9b852c3f14172c0288748ec",
+   "pictureBytes": 426365
   },
   {
    "id": "electra-one-mk3",
@@ -915,7 +1055,11 @@
    "guideSha256": "6b5cbb06db9b460c2e9bf56a336f8f7abc7a3c1731eda9d0732a0b9ab81928eb",
    "guideBytes": 1017758,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/electra-one-mk3/Electra One Mk3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/electra-one-mk3/Electra%20One%20Mk3%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "5ede635274c4b0808aab0adbf31d9ee4d133eb46104eddafe09ad9f9f966474f",
+   "pictureBytes": 304078
   },
   {
    "id": "expressive-e-osmose-ce",
@@ -938,7 +1082,11 @@
    "guideSha256": "37b1aaa0a110ab47a914fe94fd7ca54dcc8dac8d01af5a51ee121682d3c4033e",
    "guideBytes": 592736,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/expressive-e-osmose-ce/Expressive E Osmose CE MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/expressive-e-osmose-ce/Expressive%20E%20Osmose%20CE%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "8df63bc38915d8d4a584609f98ad849ee0cc1b5769ea29a450ca7c0c1c40e791",
+   "pictureBytes": 217090
   },
   {
    "id": "faderfox-christa",
@@ -961,7 +1109,11 @@
    "guideSha256": "ae09833bcfc3d605abfc5055b269fc8e94d3c55cecc1f8f5526aadc645f2c42a",
    "guideBytes": 2055178,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/faderfox-christa/Faderfox Christa MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/faderfox-christa/Faderfox%20Christa%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "ef97a6ec4ed2604d45f83679ca0f33e17a55bdc778698e60118d8745d736a4f2",
+   "pictureBytes": 410312
   },
   {
    "id": "fender-motion-16",
@@ -984,7 +1136,11 @@
    "guideSha256": "618560b678af7da05c4f319e8faf1e36ab54c632f7e8744452e23c9b6d8ea36d",
    "guideBytes": 1201139,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/fender-motion-16/Fender Motion 16 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/fender-motion-16/Fender%20Motion%2016%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "51b768f08a257895f121253053f73d0d714a761e932728e874f8b0964850a394",
+   "pictureBytes": 332109
   },
   {
    "id": "fender-motion-32",
@@ -1007,7 +1163,11 @@
    "guideSha256": "e187f812acfe5f6976438a23cb600745cfe2ee59cdc471b104e2929cadf59b17",
    "guideBytes": 1211871,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/fender-motion-32/Fender Motion 32 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/fender-motion-32/Fender%20Motion%2032%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "d058a572ba18b059485e64210b7ff27f5ceeda277721051fc09f6e59fd38f0f4",
+   "pictureBytes": 392757
   },
   {
    "id": "hercules-dj-console-rmx-2",
@@ -1031,7 +1191,11 @@
    "guideBytes": 1266232,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "Apache-2.0"
+   "licence": "Apache-2.0",
+   "picture": "mappings/hercules-dj-console-rmx-2/Hercules DJ Console RMX 2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-dj-console-rmx-2/Hercules%20DJ%20Console%20RMX%202%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "a1ee22543aa4782bba6acc29cd45669b07bd3b750195b71f38cc44e5b0c05f57",
+   "pictureBytes": 211120
   },
   {
    "id": "hercules-djcontrol-air",
@@ -1055,7 +1219,11 @@
    "guideBytes": 1767409,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "Apache-2.0"
+   "licence": "Apache-2.0",
+   "picture": "mappings/hercules-djcontrol-air/Hercules DJControl AIR MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-air/Hercules%20DJControl%20AIR%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "50eebd8f432504d1d70bed816d341d5611a1f7c08de957f7049a71a3e13e1a7d",
+   "pictureBytes": 280271
   },
   {
    "id": "hercules-djcontrol-compact",
@@ -1079,7 +1247,11 @@
    "guideBytes": 1076515,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "Apache-2.0"
+   "licence": "Apache-2.0",
+   "picture": "mappings/hercules-djcontrol-compact/Hercules DJControl Compact MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-compact/Hercules%20DJControl%20Compact%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "a6a0303f18396842a0c22367d5a8a876b02d9af2a02359e845f33fd9bada61ab",
+   "pictureBytes": 235581
   },
   {
    "id": "hercules-djcontrol-inpulse-200",
@@ -1109,7 +1281,11 @@
    "guideBytes": 2075252,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/hercules-djcontrol-inpulse-200/Hercules DJControl Inpulse 200 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-inpulse-200/Hercules%20DJControl%20Inpulse%20200%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "1ff254cd4be3e116f39e2788aa38af1202ee86d6eb4438cd8a6245b169f96197",
+   "pictureBytes": 339268
   },
   {
    "id": "hercules-djcontrol-inpulse-200-mk2",
@@ -1139,7 +1315,11 @@
    "guideBytes": 2043688,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/hercules-djcontrol-inpulse-200-mk2/Hercules DJControl Inpulse 200 MK2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-inpulse-200-mk2/Hercules%20DJControl%20Inpulse%20200%20MK2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "5dad9ccbd5dcc385f1010f09a8ac94a560657e246d450aefb699effcdd4ab6a0",
+   "pictureBytes": 339485
   },
   {
    "id": "hercules-djcontrol-inpulse-300",
@@ -1169,7 +1349,11 @@
    "guideBytes": 3022982,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/hercules-djcontrol-inpulse-300/Hercules DJControl Inpulse 300 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-inpulse-300/Hercules%20DJControl%20Inpulse%20300%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "80562f93c832bdfb24fb9848b152ffcda68567de25048f843e01c1e0d3f7a46d",
+   "pictureBytes": 414477
   },
   {
    "id": "hercules-djcontrol-inpulse-300-mk2",
@@ -1199,7 +1383,11 @@
    "guideBytes": 3014384,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/hercules-djcontrol-inpulse-300-mk2/Hercules DJControl Inpulse 300 MK2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-inpulse-300-mk2/Hercules%20DJControl%20Inpulse%20300%20MK2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "a232a5bf6fe07217085c63c3cdc045bb9860dd0115e0007b83eccfe63c715a8b",
+   "pictureBytes": 417472
   },
   {
    "id": "hercules-djcontrol-inpulse-500",
@@ -1229,7 +1417,11 @@
    "guideBytes": 3020576,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/hercules-djcontrol-inpulse-500/Hercules DJControl Inpulse 500 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-inpulse-500/Hercules%20DJControl%20Inpulse%20500%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "b21c0975b6a3535548f417a3996b968b830fbe7fe3fc4b4121d44053497e380d",
+   "pictureBytes": 405519
   },
   {
    "id": "hercules-djcontrol-inpulse-t7",
@@ -1258,7 +1450,11 @@
    "guideSha256": "b3e1e2b740e82e4d0b50bd583573f8b9fd59596c30455a343ac0c39ce5ef4740",
    "guideBytes": 2793769,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/hercules-djcontrol-inpulse-t7/Hercules DJControl Inpulse T7 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-inpulse-t7/Hercules%20DJControl%20Inpulse%20T7%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "713d4189825415dc76e666f027720875b2c754a770a1b81403e785b0e22981fc",
+   "pictureBytes": 460646
   },
   {
    "id": "hercules-djcontrol-instinct",
@@ -1282,7 +1478,11 @@
    "guideBytes": 1266761,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "Apache-2.0"
+   "licence": "Apache-2.0",
+   "picture": "mappings/hercules-djcontrol-instinct/Hercules DJControl Instinct MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-instinct/Hercules%20DJControl%20Instinct%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "80070d9604589c4e65cb99c013853b954bae434bbd346435bbb16fee16ccf5fd",
+   "pictureBytes": 207304
   },
   {
    "id": "hercules-djcontrol-jogvision",
@@ -1307,7 +1507,11 @@
    "guideBytes": 2578733,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/hercules-djcontrol-jogvision/Hercules DJControl Jogvision MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-jogvision/Hercules%20DJControl%20Jogvision%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "ebbe8b6e10d9618db4ab1d053de8a1750d1a23a6b9040c7a4df39f6c1c1fad55",
+   "pictureBytes": 329991
   },
   {
    "id": "hercules-djcontrol-mix",
@@ -1337,7 +1541,11 @@
    "guideBytes": 1524763,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/hercules-djcontrol-mix/Hercules DJControl Mix MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-mix/Hercules%20DJControl%20Mix%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "cccb0851389957af6d5c2a7b41d8afa6a2b1a4797a9e82cba84d1779981bc501",
+   "pictureBytes": 274945
   },
   {
    "id": "hercules-djcontrol-mix-ultra",
@@ -1367,7 +1575,11 @@
    "guideBytes": 2477074,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/hercules-djcontrol-mix-ultra/Hercules DJControl Mix Ultra MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-mix-ultra/Hercules%20DJControl%20Mix%20Ultra%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "8240c3b7459aaa5f155f0b058889ba2fca8478876412ee0aa8a9a30790505619",
+   "pictureBytes": 409632
   },
   {
    "id": "hercules-djcontrol-starlight",
@@ -1394,7 +1606,11 @@
    "guideSha256": "854202e13d0625997a79538542fccbb65ee627eb9b50e25a57a84110f3cc4362",
    "guideBytes": 1238442,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/hercules-djcontrol-starlight/Hercules DJControl Starlight MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-djcontrol-starlight/Hercules%20DJControl%20Starlight%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "d623d04a5c025972daac897d87432ee78ba08d1411e40e989f31a0b013af4c9c",
+   "pictureBytes": 273537
   },
   {
    "id": "hercules-p32-dj",
@@ -1422,7 +1638,11 @@
    "guideSha256": "9823508642bbe09165506eb5898aff1ab9275fcbbdd956b6b458b9b5e34802b0",
    "guideBytes": 3001769,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/hercules-p32-dj/Hercules P32 DJ MD-VJ Quick Start v1.1.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/hercules-p32-dj/Hercules%20P32%20DJ%20MD-VJ%20Quick%20Start%20v1.1.jpg",
+   "pictureSha256": "2165376793155f51b6bd02e0a3b8c74fc0cf4a174dab60421d1d5da87b6250f0",
+   "pictureBytes": 512174
   },
   {
    "id": "intech-studio-grid-pbf4-and-en16",
@@ -1445,7 +1665,11 @@
    "guideSha256": "50ead8b682b02baffc47dcf13467f7d4f19ad4237fbbdc225b57485c6a755c49",
    "guideBytes": 1266638,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/intech-studio-grid-pbf4-and-en16/Intech Studio Grid PBF4 and EN16 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/intech-studio-grid-pbf4-and-en16/Intech%20Studio%20Grid%20PBF4%20and%20EN16%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "f2caa00ed2305d5c59aef11b3c6a8f91725f31c145a2090c9ec07702557de623",
+   "pictureBytes": 320478
   },
   {
    "id": "intech-studio-zona",
@@ -1468,7 +1692,11 @@
    "guideSha256": "13b9717261f11a5fef22b0360363debbe5fe2ddcecb08ce806cadfec1460e31a",
    "guideBytes": 371380,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/intech-studio-zona/Intech Studio ZONA MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/intech-studio-zona/Intech%20Studio%20ZONA%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "a35ea3d382db32ce1f226d2e92cdfe33d0ba7cdd04bc111aa6f990af25fc18c2",
+   "pictureBytes": 228106
   },
   {
    "id": "kb-live-solutions-param8",
@@ -1491,7 +1719,11 @@
    "guideSha256": "ce13561d9a2f8e74539d218a5d745b640237b0b50ae02a343776ceb0089bc8d0",
    "guideBytes": 995565,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/kb-live-solutions-param8/KB Live Solutions param8 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/kb-live-solutions-param8/KB%20Live%20Solutions%20param8%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "240ac217ae224f993914ca34605eff65a37da6c1b0a90b36d15625583df50cb7",
+   "pictureBytes": 239850
   },
   {
    "id": "korg-nanokey",
@@ -1514,7 +1746,11 @@
    "guideSha256": "2eb8999af5ed997da2371f2ed60ad96a1903dd26d77728ef04ac0c5823358a91",
    "guideBytes": 621528,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/korg-nanokey/Korg nanoKEY MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/korg-nanokey/Korg%20nanoKEY%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "d6434d6f2361b466c804ae27d5a8e6c6e7303ded63ce12859e318e419345f609",
+   "pictureBytes": 187230
   },
   {
    "id": "korg-nanokey-fold",
@@ -1537,7 +1773,11 @@
    "guideSha256": "8a050eea5b705c968a477d892016587eb0e75d7a03d0986eaf6746854c59fc8a",
    "guideBytes": 757284,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/korg-nanokey-fold/Korg nanoKEY Fold MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/korg-nanokey-fold/Korg%20nanoKEY%20Fold%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "5e00db5b39bea6f0407b735b8ac1301004394874c549cdb7b98958b1b4deb6a6",
+   "pictureBytes": 190296
   },
   {
    "id": "korg-nanokey-studio",
@@ -1560,7 +1800,11 @@
    "guideSha256": "41703c203b697a2252fd159ec40fc5c09d220db4752b71c758235effcbf6a13e",
    "guideBytes": 972180,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/korg-nanokey-studio/Korg nanoKEY Studio MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/korg-nanokey-studio/Korg%20nanoKEY%20Studio%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "375b065083d95e7502924da841525840d703746e2eb5cde771a44c136e23e904",
+   "pictureBytes": 260205
   },
   {
    "id": "korg-nanokey2",
@@ -1583,7 +1827,11 @@
    "guideSha256": "c122a8c2e6cad4462dbd90bff87278e336b72acee069f687535c396272fd8e41",
    "guideBytes": 703047,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/korg-nanokey2/Korg nanoKEY2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/korg-nanokey2/Korg%20nanoKEY2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "c68e71f7ff5c67989822eda4a0c8c63b70ab976b07afcb67bf33f0136799288a",
+   "pictureBytes": 191918
   },
   {
    "id": "korg-nanokontrol",
@@ -1606,7 +1854,11 @@
    "guideSha256": "4fff2fca69075ad5d20d87defe03e8bf7a21207d61241fa89b3df213dfc9aff3",
    "guideBytes": 1492639,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/korg-nanokontrol/Korg nanoKONTROL MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/korg-nanokontrol/Korg%20nanoKONTROL%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "615dac3eed38209454e9b914d39be638895536bc89070c15c5fd440238450e27",
+   "pictureBytes": 228262
   },
   {
    "id": "korg-nanokontrol-studio",
@@ -1629,7 +1881,11 @@
    "guideSha256": "f24736170ac10ed27bf97e88a22d76ba8a0d0dd799fa70c224c6c92e940d0d31",
    "guideBytes": 1827845,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/korg-nanokontrol-studio/Korg nanoKONTROL Studio MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/korg-nanokontrol-studio/Korg%20nanoKONTROL%20Studio%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "7d4a7ee34b0d25801b30ab242f92aebde8671dc49585ccff28ef8b18af724a17",
+   "pictureBytes": 306921
   },
   {
    "id": "korg-nanokontrol2",
@@ -1652,7 +1908,11 @@
    "guideSha256": "64885544288174f710de37752b41dac70c476f2deb45a9ee175967fc06600882",
    "guideBytes": 1738307,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/korg-nanokontrol2/Korg nanoKONTROL2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/korg-nanokontrol2/Korg%20nanoKONTROL2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "54616cf2f00d13914fc5f054a041538ccb828b5dd264f30185c1bcf8d6e7911d",
+   "pictureBytes": 257645
   },
   {
    "id": "korg-nanopad",
@@ -1675,7 +1935,11 @@
    "guideSha256": "a6632dcf1c408da4347204fecadfcd6966b7cefdcc1467812ae06c3b653b2594",
    "guideBytes": 423145,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/korg-nanopad/Korg nanoPAD MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/korg-nanopad/Korg%20nanoPAD%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "48bd49466facd2005ca35938bd8b7b58eb9f718a300e10aae3353183451684fc",
+   "pictureBytes": 176464
   },
   {
    "id": "korg-nanopad2",
@@ -1698,7 +1962,11 @@
    "guideSha256": "a926ec33c1f31d4133eba3ed340fcb4437678be52d530d056adaaa9068b91ce5",
    "guideBytes": 551778,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/korg-nanopad2/Korg nanoPAD2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/korg-nanopad2/Korg%20nanoPAD2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "fd2d54ef9387f0bd9df85e4d17b38161f41d665cf3769759420da2ec359acf3c",
+   "pictureBytes": 178471
   },
   {
    "id": "melbourne-instruments-roto-control",
@@ -1721,7 +1989,11 @@
    "guideSha256": "bc1412ac2f8c8f0cfc542426e41a46d8b2b94195efc6ece0b3eb0fa916ae54f5",
    "guideBytes": 814117,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/melbourne-instruments-roto-control/Melbourne Instruments Roto-Control MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/melbourne-instruments-roto-control/Melbourne%20Instruments%20Roto-Control%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "80c4cb4ebf5d5876d456b6d5129b219cd5530600e378a5cd171894218c792f7b",
+   "pictureBytes": 203343
   },
   {
    "id": "midiplus-xmax-series",
@@ -1744,7 +2016,11 @@
    "guideSha256": "0b4e7ba7576457cf3249995da687ae5d1fba7695e68c041810f2adf23b1a6fec",
    "guideBytes": 1235130,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/midiplus-xmax-series/Midiplus Xmax series MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/midiplus-xmax-series/Midiplus%20Xmax%20series%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "9eaefb4e94a9ad2deef988d701569daa6305838bbf56d17c8ded8c1e798f0b18",
+   "pictureBytes": 216980
   },
   {
    "id": "nektar-impact-lx-mk3",
@@ -1767,7 +2043,11 @@
    "guideSha256": "23c589b9264a96dc2a15b7df01efe8cfafd443c81950bbb5574356bbb4034cff",
    "guideBytes": 889504,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/nektar-impact-lx-mk3/Nektar Impact LX mk3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/nektar-impact-lx-mk3/Nektar%20Impact%20LX%20mk3%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "ec90846f0d26153e80f3ab761505add8793cfb3cef3b77268ce49c2ae1932f70",
+   "pictureBytes": 229402
   },
   {
    "id": "neuzeit-instruments-drop",
@@ -1790,7 +2070,11 @@
    "guideSha256": "47d8d77cae1c7e96178f119fb354a6a27b3e4473fa978bce7cb9d354afe36b7d",
    "guideBytes": 1970349,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/neuzeit-instruments-drop/Neuzeit Instruments Drop MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/neuzeit-instruments-drop/Neuzeit%20Instruments%20Drop%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "a093e06f0ad81319e06c675be198d3ebfb20a31da92bc476d5578b481b9b0dee",
+   "pictureBytes": 385620
   },
   {
    "id": "novation-flkey-2",
@@ -1813,7 +2097,11 @@
    "guideSha256": "1d6a08ce535444813f5036d36b69f1b7a7cc7faf3b01b7b07c6ea19b5677205a",
    "guideBytes": 1251451,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/novation-flkey-2/Novation FLkey 2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/novation-flkey-2/Novation%20FLkey%202%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "1d0911e7f008162e241055a8f406485485149fa3cdcb4944431f66e6cceae20b",
+   "pictureBytes": 289421
   },
   {
    "id": "novation-flpad",
@@ -1836,7 +2124,11 @@
    "guideSha256": "7c3f6f1a3041fd1dada1a423fc4c7e75cb6d8fe12786913e5a1e2650e5dd8a4b",
    "guideBytes": 1004630,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/novation-flpad/Novation FLpad MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/novation-flpad/Novation%20FLpad%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "f24cc87b166f254e3c1b7e6e4c2f2537efca1a54d196b4ed29526af387bbbe63",
+   "pictureBytes": 327360
   },
   {
    "id": "novation-flpad-mini",
@@ -1859,7 +2151,11 @@
    "guideSha256": "4dfbe0774eb6fa2ab686e36dc4dc5eb359df88985b6f1c04abaeb04933e1ad57",
    "guideBytes": 1105454,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/novation-flpad-mini/Novation FLpad Mini MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/novation-flpad-mini/Novation%20FLpad%20Mini%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "e815d3ce947c8a14e4e943e0fb85d8d278fd73ec130198bfd64aace5723d4f18",
+   "pictureBytes": 333626
   },
   {
    "id": "novation-launch-control-3",
@@ -1882,7 +2178,11 @@
    "guideSha256": "4cfbc5c38f73dffa6600df233ab57dad1865b920367edbaeb2b80c98e25f98ba",
    "guideBytes": 851254,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/novation-launch-control-3/Novation Launch Control 3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/novation-launch-control-3/Novation%20Launch%20Control%203%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "482cfbe85c235986c0c1b4160fc5a010433c0c421765dcf2fc646f77aeaca785",
+   "pictureBytes": 258700
   },
   {
    "id": "novation-launch-control-xl",
@@ -1905,7 +2205,11 @@
    "guideSha256": "ed1f4efd2e9c7e94e00eb4c0e4c9ff6f4b664a2c231624e989ec753fa3b0c8be",
    "guideBytes": 1720864,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/novation-launch-control-xl/Novation Launch Control XL MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/novation-launch-control-xl/Novation%20Launch%20Control%20XL%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "f8d97f295c2e48d4f21c4b9327194ec86e5c1fb0c28ffb392124df064e7331ee",
+   "pictureBytes": 294179
   },
   {
    "id": "novation-launch-control-xl-3",
@@ -1928,7 +2232,11 @@
    "guideSha256": "72f2dbf6f03afab8002b58e4cd8b86b03cafa569554ddce1782bdec8f8c7a936",
    "guideBytes": 1370753,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/novation-launch-control-xl-3/Novation Launch Control XL 3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/novation-launch-control-xl-3/Novation%20Launch%20Control%20XL%203%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "236047dc2c93c3e3d0782f735976908380c35c36ebcad6b9dea442db0eb5e2ac",
+   "pictureBytes": 289944
   },
   {
    "id": "novation-launchkey-mk4",
@@ -1952,7 +2260,11 @@
    "guideSha256": "c3ce93adb127bc630ba03f5652186d46d742fb019bdcb93c38576eb493f2b37e",
    "guideBytes": 1599984,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/novation-launchkey-mk4/Novation Launchkey MK4 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/novation-launchkey-mk4/Novation%20Launchkey%20MK4%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "593a5c2500cf101c9b32ad5fc96c75f9d28a0ca8c5ba3f26f35ecaab974bbb66",
+   "pictureBytes": 296917
   },
   {
    "id": "novation-launchpad-mini-mk3",
@@ -1975,7 +2287,11 @@
    "guideSha256": "071e5e4f1216319b5471ecd06bc2754acd97fae9a3f7dea6e20d8cf64464e02d",
    "guideBytes": 1593020,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/novation-launchpad-mini-mk3/Novation Launchpad Mini MK3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/novation-launchpad-mini-mk3/Novation%20Launchpad%20Mini%20MK3%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "10f3c0de2e29610c93b3505cd74f6428cf80c69b64360edb7044344c926da31b",
+   "pictureBytes": 361668
   },
   {
    "id": "novation-launchpad-pro-mk3",
@@ -1998,7 +2314,11 @@
    "guideSha256": "6a5602a15d605ea8d6ffd51545af067ea6f035effb624ec4a5dcd78202f5520a",
    "guideBytes": 2148740,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/novation-launchpad-pro-mk3/Novation Launchpad Pro MK3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/novation-launchpad-pro-mk3/Novation%20Launchpad%20Pro%20MK3%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "e18674881fde534c660b76de0b0816bbc498751ad3ed695e1505025c7245ead5",
+   "pictureBytes": 400549
   },
   {
    "id": "novation-launchpad-x",
@@ -2021,7 +2341,11 @@
    "guideSha256": "a73b082fe95aa839673776be7282166f8fb865a4bf02f27235d294ec269695df",
    "guideBytes": 1480873,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/novation-launchpad-x/Novation Launchpad X MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/novation-launchpad-x/Novation%20Launchpad%20X%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "d8b29eda4cf8e51e51a0814a085702d022d3125fd580156925beeb09099a8eb3",
+   "pictureBytes": 352873
   },
   {
    "id": "numark-dj2go2-touch",
@@ -2049,7 +2373,11 @@
    "guideBytes": 1407585,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/numark-dj2go2-touch/Numark DJ2GO2 Touch MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-dj2go2-touch/Numark%20DJ2GO2%20Touch%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "7ef239e893dc29d196dcf25accd686453e96550d5ce0121127184dd8ff2a1ad2",
+   "pictureBytes": 277956
   },
   {
    "id": "numark-mixstream-pro",
@@ -2078,7 +2406,11 @@
    "guideBytes": 1832024,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/numark-mixstream-pro/Numark Mixstream Pro MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-mixstream-pro/Numark%20Mixstream%20Pro%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "03d98591002bf8ef4453b4bc46f47bd5978c29583ab7c593794eaf8308eb25ad",
+   "pictureBytes": 259022
   },
   {
    "id": "numark-mixtrack-go",
@@ -2105,7 +2437,11 @@
    "guideSha256": "47f60bdb5974deea66daaea18dadde984dd2fa406fb6183bd44c1f4c33861218",
    "guideBytes": 1369263,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/numark-mixtrack-go/Numark Mixtrack Go MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-mixtrack-go/Numark%20Mixtrack%20Go%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "caa1f283e61ed25d871c63e207bf8c31149d30f191f214a5cee71fe1d3f29c1a",
+   "pictureBytes": 264244
   },
   {
    "id": "numark-mixtrack-platinum",
@@ -2134,7 +2470,11 @@
    "guideSha256": "8858a75ea1b960320ce2089199d058c21da509f47e81a041a03c17842d7b31af",
    "guideBytes": 2310628,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/numark-mixtrack-platinum/Numark Mixtrack Platinum MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-mixtrack-platinum/Numark%20Mixtrack%20Platinum%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "4e6355df649399f16f742af16bc12e1dde2590b867f4b2c7589e428f57af09f5",
+   "pictureBytes": 379184
   },
   {
    "id": "numark-mixtrack-platinum-fx",
@@ -2164,7 +2504,11 @@
    "guideBytes": 2814824,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/numark-mixtrack-platinum-fx/Numark Mixtrack Platinum FX MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-mixtrack-platinum-fx/Numark%20Mixtrack%20Platinum%20FX%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "a20dc0371d5ba664a75c12f6e1d03f7bac2541c76c258a20e23c5b0ee3c94096",
+   "pictureBytes": 341425
   },
   {
    "id": "numark-mixtrack-pro-3-and-mixtrack-3",
@@ -2189,7 +2533,11 @@
    "guideSha256": "c28f1d6155e3e00c42ce54f1602f778f5337915abb427731d955e784c82b3cc5",
    "guideBytes": 1913168,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/numark-mixtrack-pro-3-and-mixtrack-3/Numark Mixtrack Pro 3 and Mixtrack 3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-mixtrack-pro-3-and-mixtrack-3/Numark%20Mixtrack%20Pro%203%20and%20Mixtrack%203%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "7b41f7988df66b2e9127cd4fcef8ba37c5b07aba6884bcf817c8d3ceafbfbf5f",
+   "pictureBytes": 362242
   },
   {
    "id": "numark-mixtrack-pro-fx",
@@ -2219,7 +2567,11 @@
    "guideBytes": 2814424,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/numark-mixtrack-pro-fx/Numark Mixtrack Pro FX MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-mixtrack-pro-fx/Numark%20Mixtrack%20Pro%20FX%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "0828c9ca323195b0b32a54d684a4afad250acc314c49e8996967d854927cedf0",
+   "pictureBytes": 324693
   },
   {
    "id": "numark-mixtrack-pro-ii-and-mixtrack-ii",
@@ -2242,7 +2594,11 @@
    "guideSha256": "117a8788c8d92fed3a821969b3f94b027212d8b4f9b512d4f2d093f1e3deaa91",
    "guideBytes": 1828782,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/numark-mixtrack-pro-ii-and-mixtrack-ii/Numark Mixtrack Pro II and Mixtrack II MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-mixtrack-pro-ii-and-mixtrack-ii/Numark%20Mixtrack%20Pro%20II%20and%20Mixtrack%20II%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "b37c998efcaecd2dfa49d5e904d14b2c22bf6f9cd65743d6d5ff2d876a6c695f",
+   "pictureBytes": 356340
   },
   {
    "id": "numark-ns4fx",
@@ -2274,7 +2630,11 @@
    "guideBytes": 2477405,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/numark-ns4fx/Numark NS4FX MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-ns4fx/Numark%20NS4FX%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "edce574ec4e3500c1fe66bc305d4671b29f15e2c61170fe23d42b6cb63d3d81a",
+   "pictureBytes": 346988
   },
   {
    "id": "numark-ns6ii",
@@ -2303,7 +2663,11 @@
    "guideSha256": "ef9ddc5558912955d2d0cd6015ff2f519d87aec949471136ad60c2e0db78a0ba",
    "guideBytes": 2531146,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/numark-ns6ii/Numark NS6II MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-ns6ii/Numark%20NS6II%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "77ab961a8de3f4d91757e29ae6264a3ce706cedfb9fddc37ea4eda41eb09daac",
+   "pictureBytes": 401823
   },
   {
    "id": "numark-ns7",
@@ -2326,7 +2690,11 @@
    "guideSha256": "0ebb9944308f945db3951feb8f0e35b1ccc225273b7394999ed006699a4634c3",
    "guideBytes": 1294916,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/numark-ns7/Numark NS7 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-ns7/Numark%20NS7%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "96a8fae5e9cbfda6da631b8f15c7c75665c754b8130459c73a3f43e0e71313e0",
+   "pictureBytes": 279582
   },
   {
    "id": "numark-party-mix",
@@ -2354,7 +2722,11 @@
    "guideBytes": 1212645,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/numark-party-mix/Numark Party Mix MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-party-mix/Numark%20Party%20Mix%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "e464e69d558cb861fe1855010cc01f4006e93ab212f8bb55ac39f1b4824d8685",
+   "pictureBytes": 247965
   },
   {
    "id": "numark-party-mix-iii",
@@ -2381,7 +2753,11 @@
    "guideSha256": "11fa8d5f704bb8a704c7228a49a3298715ee5f9d823700b143e575d60cfd685e",
    "guideBytes": 1488559,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/numark-party-mix-iii/Numark Party Mix III MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-party-mix-iii/Numark%20Party%20Mix%20III%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "2e562be93fb41a16e5bbcacce615853b7b85ddcb64052a35bf67c016609459de",
+   "pictureBytes": 279551
   },
   {
    "id": "numark-party-mix-mkii-and-party-mix-live",
@@ -2409,7 +2785,11 @@
    "guideBytes": 1318305,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/numark-party-mix-mkii-and-party-mix-live/Numark Party Mix MKII and Party Mix Live MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-party-mix-mkii-and-party-mix-live/Numark%20Party%20Mix%20MKII%20and%20Party%20Mix%20Live%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "e791d2f09317660c388aa21f091c3ccb711cbb230c184e2abd22bbb318c7e54d",
+   "pictureBytes": 251997
   },
   {
    "id": "numark-scratch",
@@ -2439,7 +2819,11 @@
    "guideBytes": 1130330,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/numark-scratch/Numark Scratch MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-scratch/Numark%20Scratch%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "a1f21e5bffd817c58514fd25953ce03b909061a44bf8ac950c9387c12b28635f",
+   "pictureBytes": 212436
   },
   {
    "id": "numark-v7",
@@ -2463,7 +2847,11 @@
    "guideBytes": 1587593,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/numark-v7/Numark V7 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/numark-v7/Numark%20V7%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "a2e92b54346a0d18b214c2aad5f6c5d96104ecb403902e6f7902da5c8d895eda",
+   "pictureBytes": 190219
   },
   {
    "id": "oxi-instruments-e16",
@@ -2486,7 +2874,11 @@
    "guideSha256": "b5ba200acb956c2e6639a75aeede1ea00df75dcfec784a11831ba2bb31da5df0",
    "guideBytes": 948209,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/oxi-instruments-e16/OXI Instruments E16 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/oxi-instruments-e16/OXI%20Instruments%20E16%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "b1cd29d890d3570b2362d74f0a01a4c98d7cb49e7c9a6d88b71745ce1f0af3e7",
+   "pictureBytes": 233001
   },
   {
    "id": "pioneer-dj-ddj-1000",
@@ -2517,7 +2909,11 @@
    "guideBytes": 3879161,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-1000/Pioneer DJ DDJ-1000 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-1000/Pioneer%20DJ%20DDJ-1000%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "2a62967e38e163579936030a712231a5b5a65ae9baf3a6ef17f5f46976fa0f07",
+   "pictureBytes": 450651
   },
   {
    "id": "pioneer-dj-ddj-200",
@@ -2545,7 +2941,11 @@
    "guideBytes": 1579070,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-200/Pioneer DJ DDJ-200 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-200/Pioneer%20DJ%20DDJ-200%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "c99f19dc14f360d9eed378326b179e6ab62315d5701ccaebba332e81828ba243",
+   "pictureBytes": 274876
   },
   {
    "id": "pioneer-dj-ddj-400",
@@ -2574,7 +2974,11 @@
    "guideBytes": 3093489,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-400/Pioneer DJ DDJ-400 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-400/Pioneer%20DJ%20DDJ-400%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "4ce4b685d3299719b8ac1d4f5ec18a928af1bb0d5fb8beeb028884728a8187bb",
+   "pictureBytes": 411038
   },
   {
    "id": "pioneer-dj-ddj-800",
@@ -2603,7 +3007,11 @@
    "guideBytes": 3606625,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-800/Pioneer DJ DDJ-800 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-800/Pioneer%20DJ%20DDJ-800%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "dc632bef372688bf9e4a971fd7adb8dafae6d6186fa20914a8a0f690cd94cf55",
+   "pictureBytes": 423599
   },
   {
    "id": "pioneer-dj-ddj-ergo",
@@ -2631,7 +3039,11 @@
    "guideBytes": 2790581,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-ergo/Pioneer DJ DDJ-ERGO MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-ergo/Pioneer%20DJ%20DDJ-ERGO%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "eb6d44a24551ecf6fcca62c29c2d41b9b28d6a072a942051e0b21a6fa251507f",
+   "pictureBytes": 351850
   },
   {
    "id": "pioneer-dj-ddj-flx10",
@@ -2662,7 +3074,11 @@
    "guideBytes": 3756234,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-flx10/Pioneer DJ DDJ-FLX10 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-flx10/Pioneer%20DJ%20DDJ-FLX10%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "272015ad7ca0195e3608fcd51a2d215e704460e695415b8059d91a63e7624c87",
+   "pictureBytes": 449263
   },
   {
    "id": "pioneer-dj-ddj-flx2",
@@ -2690,7 +3106,11 @@
    "guideBytes": 2185525,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-flx2/Pioneer DJ DDJ-FLX2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-flx2/Pioneer%20DJ%20DDJ-FLX2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "70a0c28dbe6340a5858598b09db6c0c0a618fc0fe3b39cbc8667a1f690b18df4",
+   "pictureBytes": 372291
   },
   {
    "id": "pioneer-dj-ddj-flx4",
@@ -2719,7 +3139,11 @@
    "guideBytes": 3068984,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-flx4/Pioneer DJ DDJ-FLX4 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-flx4/Pioneer%20DJ%20DDJ-FLX4%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "adca19bcc23b9fae62529584f7adf3666778022b76d044ee76261293765369a7",
+   "pictureBytes": 409153
   },
   {
    "id": "pioneer-dj-ddj-flx6",
@@ -2751,7 +3175,11 @@
    "guideBytes": 3947992,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-flx6/Pioneer DJ DDJ-FLX6 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-flx6/Pioneer%20DJ%20DDJ-FLX6%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "e8ee5d4730e59bbe76b300da507f719cf5219c5578a1e4086cdb69cd4aa0b455",
+   "pictureBytes": 444154
   },
   {
    "id": "pioneer-dj-ddj-rb",
@@ -2781,7 +3209,11 @@
    "guideBytes": 3077036,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-rb/Pioneer DJ DDJ-RB MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-rb/Pioneer%20DJ%20DDJ-RB%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "f7979d6e0fc47cb1eec544556a5f2d33fcf527f5d43e24ca951b6e2de3c7464b",
+   "pictureBytes": 414888
   },
   {
    "id": "pioneer-dj-ddj-rev1",
@@ -2811,7 +3243,11 @@
    "guideBytes": 2919614,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "Apache-2.0"
+   "licence": "Apache-2.0",
+   "picture": "mappings/pioneer-dj-ddj-rev1/Pioneer DJ DDJ-REV1 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-rev1/Pioneer%20DJ%20DDJ-REV1%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "9fbc5f7d2fa45d513152401c2b0d66fc519aeaa99fe0456c1bd9948e23fb1763",
+   "pictureBytes": 395347
   },
   {
    "id": "pioneer-dj-ddj-rev5",
@@ -2841,7 +3277,11 @@
    "guideBytes": 3144857,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-rev5/Pioneer DJ DDJ-REV5 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-rev5/Pioneer%20DJ%20DDJ-REV5%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "24eeace463a4025a4b28a624ceffae61f2007340b2d8e8e84efe3d9fa54a8202",
+   "pictureBytes": 416295
   },
   {
    "id": "pioneer-dj-ddj-rev7",
@@ -2873,7 +3313,11 @@
    "guideBytes": 3769367,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "Apache-2.0"
+   "licence": "Apache-2.0",
+   "picture": "mappings/pioneer-dj-ddj-rev7/Pioneer DJ DDJ-REV7 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-rev7/Pioneer%20DJ%20DDJ-REV7%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "640176fcc4be26583085e08345a3e1dec12340d8f92ba232a3a010f9b6d7551f",
+   "pictureBytes": 417825
   },
   {
    "id": "pioneer-dj-ddj-rr",
@@ -2903,7 +3347,11 @@
    "guideBytes": 3491899,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-rr/Pioneer DJ DDJ-RR MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-rr/Pioneer%20DJ%20DDJ-RR%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "18aaa125c3ac9a4276c689e36ef79b1b372ba9fd0b0d297da6c8c2043d737399",
+   "pictureBytes": 421077
   },
   {
    "id": "pioneer-dj-ddj-rx",
@@ -2935,7 +3383,11 @@
    "guideBytes": 4135265,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-rx/Pioneer DJ DDJ-RX MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-rx/Pioneer%20DJ%20DDJ-RX%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "5b0aa5ff401421d851dbef8331ed4e41644c4172c9c60aa9ab22917504215e5f",
+   "pictureBytes": 462311
   },
   {
    "id": "pioneer-dj-ddj-rz",
@@ -2967,7 +3419,11 @@
    "guideBytes": 3985411,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-rz/Pioneer DJ DDJ-RZ MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-rz/Pioneer%20DJ%20DDJ-RZ%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "393cbb25589aefff206511f96614702e832772b39fb50d3ce2903466d5f5f179",
+   "pictureBytes": 441407
   },
   {
    "id": "pioneer-dj-ddj-rzx",
@@ -2999,7 +3455,11 @@
    "guideBytes": 3878063,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-rzx/Pioneer DJ DDJ-RZX MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-rzx/Pioneer%20DJ%20DDJ-RZX%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "c09791058dbe893e99338d8fcd7d5f5651d526f23a8427f895c11a9400dbb7b5",
+   "pictureBytes": 433857
   },
   {
    "id": "pioneer-dj-ddj-sb",
@@ -3029,7 +3489,11 @@
    "guideBytes": 2491808,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-sb/Pioneer DJ DDJ-SB MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-sb/Pioneer%20DJ%20DDJ-SB%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "96b11c8bc69c6238fccf520bcb20fe44152a92663111bc582735c525d43ae88e",
+   "pictureBytes": 341814
   },
   {
    "id": "pioneer-dj-ddj-sb2",
@@ -3059,7 +3523,11 @@
    "guideBytes": 2457228,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-sb2/Pioneer DJ DDJ-SB2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-sb2/Pioneer%20DJ%20DDJ-SB2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "ef2ffeaae202a27ef5016cfbd11480496fc5cd26f3c83b7889d0b55a75437257",
+   "pictureBytes": 362253
   },
   {
    "id": "pioneer-dj-ddj-sb3",
@@ -3089,7 +3557,11 @@
    "guideBytes": 3227267,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-sb3/Pioneer DJ DDJ-SB3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-sb3/Pioneer%20DJ%20DDJ-SB3%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "ca13426d0031d9813a9b8c36c5a0345f317e9b60a150e31caf121782840dd5c0",
+   "pictureBytes": 420161
   },
   {
    "id": "pioneer-dj-ddj-sp1",
@@ -3119,7 +3591,11 @@
    "guideBytes": 2893781,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-sp1/Pioneer DJ DDJ-SP1 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-sp1/Pioneer%20DJ%20DDJ-SP1%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "fe73c37fe66e1f8d546d89b9983c5bd6fc321e8500e9106d685ab37c0137379e",
+   "pictureBytes": 461140
   },
   {
    "id": "pioneer-dj-ddj-sr",
@@ -3149,7 +3625,11 @@
    "guideBytes": 3271031,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-sr/Pioneer DJ DDJ-SR MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-sr/Pioneer%20DJ%20DDJ-SR%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "ff26767a4d47ea3ea353f98ec42733fa7145ec6a32b92a27a8d418aca9b06c3c",
+   "pictureBytes": 417381
   },
   {
    "id": "pioneer-dj-ddj-sx",
@@ -3181,7 +3661,11 @@
    "guideBytes": 4139646,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-sx/Pioneer DJ DDJ-SX MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-sx/Pioneer%20DJ%20DDJ-SX%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "20bf83d97f736b2693830ae16ef5d9338a4907b43945f7c3e3dfdf2d604ab5b1",
+   "pictureBytes": 433525
   },
   {
    "id": "pioneer-dj-ddj-sx2",
@@ -3213,7 +3697,11 @@
    "guideBytes": 4059481,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-sx2/Pioneer DJ DDJ-SX2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-sx2/Pioneer%20DJ%20DDJ-SX2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "fa4f74a318cbc11564da2967e5edd0a8a878651de1e9c974a3f35098f934690c",
+   "pictureBytes": 438111
   },
   {
    "id": "pioneer-dj-ddj-sx3",
@@ -3245,7 +3733,11 @@
    "guideBytes": 3579622,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "Apache-2.0"
+   "licence": "Apache-2.0",
+   "picture": "mappings/pioneer-dj-ddj-sx3/Pioneer DJ DDJ-SX3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-sx3/Pioneer%20DJ%20DDJ-SX3%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "091b6b9f602fcb2f6cdbbf37dba3a198c6747f97d5be55470f5e1be4d5ad826a",
+   "pictureBytes": 471294
   },
   {
    "id": "pioneer-dj-ddj-sz",
@@ -3277,7 +3769,11 @@
    "guideBytes": 3893214,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-sz/Pioneer DJ DDJ-SZ MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-sz/Pioneer%20DJ%20DDJ-SZ%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "ce8938c9c9dddeac0d388f57dd58ccb6e226363c2135f960e254ea250ba3596b",
+   "pictureBytes": 440924
   },
   {
    "id": "pioneer-dj-ddj-wego",
@@ -3305,7 +3801,11 @@
    "guideBytes": 2060917,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-wego/Pioneer DJ DDJ-WeGO MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-wego/Pioneer%20DJ%20DDJ-WeGO%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "c86a0273458b994c5b6ca32051b4c45104b3910d2b5b28c08124c93666504464",
+   "pictureBytes": 321809
   },
   {
    "id": "pioneer-dj-ddj-wego2",
@@ -3333,7 +3833,11 @@
    "guideBytes": 2060972,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-wego2/Pioneer DJ DDJ-WeGO2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-wego2/Pioneer%20DJ%20DDJ-WeGO2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "34a7b3e3bad710fa69ce870254a95c2f0667138a8d894709be32fff5cf56dda1",
+   "pictureBytes": 322479
   },
   {
    "id": "pioneer-dj-ddj-wego3",
@@ -3361,7 +3865,11 @@
    "guideBytes": 2202544,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-wego3/Pioneer DJ DDJ-WeGO3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-wego3/Pioneer%20DJ%20DDJ-WeGO3%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "cf3ffa44151ea7b6f859e7fbf33baed1b225841194e4b7215431ec70fc74f9b3",
+   "pictureBytes": 316694
   },
   {
    "id": "pioneer-dj-ddj-wego4",
@@ -3389,7 +3897,11 @@
    "guideBytes": 2225364,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-wego4/Pioneer DJ DDJ-WeGO4 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-wego4/Pioneer%20DJ%20DDJ-WeGO4%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "6a0756929f1c8b2d60fbc0391a4f391e62fb3e7518ceeeab4510dab3d9760e03",
+   "pictureBytes": 319245
   },
   {
    "id": "pioneer-dj-ddj-xp1",
@@ -3417,7 +3929,11 @@
    "guideBytes": 2238867,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-xp1/Pioneer DJ DDJ-XP1 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-xp1/Pioneer%20DJ%20DDJ-XP1%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "e914c75c2d6d0ee993ebe642ced163a54f22fe9c3e194d86b06df7ba563cd134",
+   "pictureBytes": 342658
   },
   {
    "id": "pioneer-dj-ddj-xp2",
@@ -3445,7 +3961,11 @@
    "guideBytes": 2109935,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-ddj-xp2/Pioneer DJ DDJ-XP2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-ddj-xp2/Pioneer%20DJ%20DDJ-XP2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "f9cc96bba929e39670b0db3d1b438092bbd277b688a8f1f50b13e779848f2e8b",
+   "pictureBytes": 313028
   },
   {
    "id": "pioneer-dj-djm-s11",
@@ -3475,7 +3995,11 @@
    "guideBytes": 2766639,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-djm-s11/Pioneer DJ DJM-S11 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-djm-s11/Pioneer%20DJ%20DJM-S11%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "4a110ff8227881aa49d6ba634dd9a67f242ae4feaf679eb31813cbced467188c",
+   "pictureBytes": 360790
   },
   {
    "id": "pioneer-dj-djm-s7",
@@ -3505,7 +4029,11 @@
    "guideBytes": 2405041,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-djm-s7/Pioneer DJ DJM-S7 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-djm-s7/Pioneer%20DJ%20DJM-S7%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "c2c3a4f402b15a81fc8a3b850d61077e7bd806c48f8bf7fd4708868f877c2a0a",
+   "pictureBytes": 337527
   },
   {
    "id": "pioneer-dj-djm-s9",
@@ -3534,7 +4062,11 @@
    "guideBytes": 2410118,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-djm-s9/Pioneer DJ DJM-S9 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-djm-s9/Pioneer%20DJ%20DJM-S9%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "e7396bbe8e68ecdcea3288b3902cbaed9a00d179a47816d15f7d82ffae1b6c09",
+   "pictureBytes": 329620
   },
   {
    "id": "pioneer-dj-opus-quad",
@@ -3560,7 +4092,11 @@
    "guideBytes": 2824242,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-opus-quad/Pioneer DJ OPUS-QUAD MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-opus-quad/Pioneer%20DJ%20OPUS-QUAD%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "c9b16ff9f6dbe556ee198664db64e48a16e27a12e93ed5fafa8dd392beaa6e97",
+   "pictureBytes": 344395
   },
   {
    "id": "pioneer-dj-xdj-rr",
@@ -3588,7 +4124,11 @@
    "guideBytes": 2690363,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-xdj-rr/Pioneer DJ XDJ-RR MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-xdj-rr/Pioneer%20DJ%20XDJ-RR%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "da5db3785124cda954977a09df126661abe0c8bcd61bafcd779ce2446f492f80",
+   "pictureBytes": 372914
   },
   {
    "id": "pioneer-dj-xdj-rx",
@@ -3614,7 +4154,11 @@
    "guideBytes": 2861589,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-xdj-rx/Pioneer DJ XDJ-RX MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-xdj-rx/Pioneer%20DJ%20XDJ-RX%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "c5da8b26c095af81a49268abecb475d74b8386a66b2a322e2ac2b9bc7ef9fe6b",
+   "pictureBytes": 389404
   },
   {
    "id": "pioneer-dj-xdj-rx2",
@@ -3642,7 +4186,11 @@
    "guideBytes": 2736071,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-xdj-rx2/Pioneer DJ XDJ-RX2 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-xdj-rx2/Pioneer%20DJ%20XDJ-RX2%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "5405b73466b9ee1419ef41311a5b1291f8a0a85f078f4bd9d17735676a204401",
+   "pictureBytes": 387014
   },
   {
    "id": "pioneer-dj-xdj-rx3",
@@ -3670,7 +4218,11 @@
    "guideBytes": 3220589,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-xdj-rx3/Pioneer DJ XDJ-RX3 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-xdj-rx3/Pioneer%20DJ%20XDJ-RX3%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "b6f642bb23ebb634122cf3aa29c3bc0e35495f0a64611d40dc2cb6b216d0e750",
+   "pictureBytes": 441718
   },
   {
    "id": "pioneer-dj-xdj-xz",
@@ -3700,7 +4252,11 @@
    "guideBytes": 2396036,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "GPL-2.0-or-later"
+   "licence": "GPL-2.0-or-later",
+   "picture": "mappings/pioneer-dj-xdj-xz/Pioneer DJ XDJ-XZ MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/pioneer-dj-xdj-xz/Pioneer%20DJ%20XDJ-XZ%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "2f7304f5dde43b340d68132aa91d777e4e8eafc7cad245e9905dc0aff2f3f2bc",
+   "pictureBytes": 394235
   },
   {
    "id": "polyend-keys",
@@ -3723,7 +4279,11 @@
    "guideSha256": "eb349bacd76f855935970f61a27b49e9823dd28446d17e3ac5f959ef22c41e58",
    "guideBytes": 725561,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/polyend-keys/Polyend Keys MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/polyend-keys/Polyend%20Keys%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "7ace4cb75b00d1e531cb786ecb41ef0f144554044888d390f00b628638f2c8c9",
+   "pictureBytes": 229601
   },
   {
    "id": "rane-four",
@@ -3753,7 +4313,11 @@
    "guideBytes": 2076874,
    "added": "2027-01-01",
    "kind": "dj",
-   "licence": "Apache-2.0"
+   "licence": "Apache-2.0",
+   "picture": "mappings/rane-four/Rane FOUR MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/rane-four/Rane%20FOUR%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "111083c63c7b886bd05714c3317d1803a4078cc85225317a07f9d6ef45f0d27e",
+   "pictureBytes": 333559
   },
   {
    "id": "rane-one",
@@ -3780,7 +4344,11 @@
    "guideSha256": "9ad2ab5347b45c2ac2ec987c3dd1f13674128aeb68cc596f4cb97d9b1f1881d5",
    "guideBytes": 1951270,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/rane-one/Rane ONE MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/rane-one/Rane%20ONE%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "c855b6e97abd3e088fe3f01bd423eef95c3438d2d9bd3f6e98a71319b85c305e",
+   "pictureBytes": 284238
   },
   {
    "id": "rane-one-mkii",
@@ -3807,7 +4375,11 @@
    "guideSha256": "e6b255458ed1cff4c6ca4a243920e692bfb07eace9c77c3f8c48745d4b7e8766",
    "guideBytes": 1932469,
    "added": "2027-01-01",
-   "kind": "dj"
+   "kind": "dj",
+   "picture": "mappings/rane-one-mkii/Rane ONE MKII MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/rane-one-mkii/Rane%20ONE%20MKII%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "f9fbaf4d62c2ef636d036567e5454b16fff1c20ed627365b782fe664b5e05357",
+   "pictureBytes": 277738
   },
   {
    "id": "reloop-keypad-pro",
@@ -3830,7 +4402,11 @@
    "guideSha256": "c493ffb09b82c224a69ae1a9c6d6577bf285254aed09966cd91722eb41b64620",
    "guideBytes": 1836560,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/reloop-keypad-pro/Reloop Keypad Pro MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/reloop-keypad-pro/Reloop%20Keypad%20Pro%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "60df98703490a3e9fd767c598e1009deb655b9a614ad8c8fe8e2216cdbb3fe7a",
+   "pictureBytes": 313964
   },
   {
    "id": "samson-conspiracy",
@@ -3853,7 +4429,11 @@
    "guideSha256": "c5b4e1b62d72e5e3a9af4e22ccbaff146a0c1dbe40c6d6f9a5697d121f2608d6",
    "guideBytes": 1129803,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/samson-conspiracy/Samson Conspiracy MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/samson-conspiracy/Samson%20Conspiracy%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "00f55dbdaa2e83218eaa69d3831d1822006e079bdbe81185b7075d9105a2422a",
+   "pictureBytes": 293263
   },
   {
    "id": "serato-slab",
@@ -3877,7 +4457,11 @@
    "guideSha256": "f117edde9e60e1f551ac44435d3f4c71a6d753d437da2fda180c1e9ddaa92128",
    "guideBytes": 1354972,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/serato-slab/Serato SLAB MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/serato-slab/Serato%20SLAB%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "f2e1a117f5b71206661427042a1e496c94cf4efc04a97e9b6c6f675cb96778ca",
+   "pictureBytes": 338333
   },
   {
    "id": "shik-s32",
@@ -3900,7 +4484,11 @@
    "guideSha256": "795497a9c4e86cbdcb086c1845940aab49f7cdd89c0e06f40f0a957956224a3e",
    "guideBytes": 910783,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/shik-s32/SHIK S32 MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/shik-s32/SHIK%20S32%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "5d3639b5e69596655d3a94bcde8788b624de024c1578e22d304f314a9e9e4c86",
+   "pictureBytes": 254899
   },
   {
    "id": "velours-devices-karl",
@@ -3923,7 +4511,11 @@
    "guideSha256": "871f446ed514710a0f2b5265ba50d551ae9c3ddee6c87dda70e48d6b429ac69a",
    "guideBytes": 1855568,
    "added": "2027-01-01",
-   "kind": "midi"
+   "kind": "midi",
+   "picture": "mappings/velours-devices-karl/Velours Devices KARL MD-VJ Quick Start v1.0.jpg",
+   "pictureUrl": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/mappings/velours-devices-karl/Velours%20Devices%20KARL%20MD-VJ%20Quick%20Start%20v1.0.jpg",
+   "pictureSha256": "c9dbbf8509c07ded2a5ef200753d49225e534694256917bc6ed42d2b53e87c10",
+   "pictureBytes": 349483
   }
  ]
 }
