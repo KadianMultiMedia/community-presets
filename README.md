@@ -28,4 +28,4 @@ Ready-made MIDI mappings for MD-VJ, with a PDF guide for each of 148 controllers
 
 ## Contact
 
-Reports and removal requests: KiDKADiAN@GMAiL.COM
+Reports and removal requests: [contact form](https://kadianmultimedia.github.io/community-presets/contact.html)

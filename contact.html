@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact: MilkDeck apps</title>
+<meta name="description" content="Write to the maker of MD-VJ, MD-ONE, MD-FARM and the other MilkDeck apps.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 16px; background: #0d0d12; color: #e8e8e8; font: 15px/1.5 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  body.in { padding: 0; }
+  form { max-width: 720px; margin: 0 auto; padding: 20px; background: #181820; border: 1px solid #30303c; border-radius: 14px; display: grid; gap: 14px; }
+  .in form { max-width: none; }
+  h1 { margin: 0; font-size: 20px; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+  label { display: grid; gap: 5px; font-size: 13px; color: #b8b8c4; min-width: 0; }
+  input, select, textarea { width: 100%; padding: 10px 11px; border: 1px solid #3c3c4a; border-radius: 8px; background: #0d0d12; color: #e8e8e8; font: inherit; font-size: 15px; }
+  textarea { min-height: 150px; resize: vertical; }
+  input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible { outline: 2px solid #ff9f43; outline-offset: 1px; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; }
+  button { padding: 11px 18px; border: 1px solid #3c3c4a; border-radius: 9px; background: #22222c; color: #e8e8e8; font: inherit; font-weight: 600; cursor: pointer; }
+  button.main { background: #ff9f43; border-color: #ff9f43; color: #14161a; }
+  p { margin: 0; font-size: 13px; color: #b8b8c4; }
+  #say { min-height: 20px; color: #e8e8e8; }
+</style>
+</head>
+<body>
+<form id="f" novalidate>
+  <h1>Write to us</h1>
+  <div class="two">
+    <label>App
+      <select id="app"></select></label>
+    <label>What is it about?
+      <select id="about"><option>Help</option><option>A bug</option><option>An idea</option><option>Privacy</option><option>Something else</option></select></label>
+  </div>
+  <div class="two">
+    <label>Your name (optional)
+      <input id="name" autocomplete="name"></label>
+    <label>Version of the app, and your computer or iPad
+      <input id="version" placeholder="1.3.1, MacBook Pro M1, macOS 15"></label>
+  </div>
+  <label>Your message
+    <textarea id="text" required placeholder="What you were doing, what happened, and what you expected"></textarea></label>
+  <div class="row">
+    <button class="main" type="submit">Send with my mail app</button>
+    <button type="button" id="gmail">Send with Gmail</button>
+    <button type="button" id="copy">Copy the message</button>
+  </div>
+  <p id="say" role="status"></p>
+  <p>The form opens the finished message in your own mail, so you can add pictures or files before you send it. Nothing is sent or stored by this page.</p>
+</form>
+<script>
+  const $ = id => document.getElementById(id), to = ["kadianmultimedia", "gmail.com"].join("@");
+  const apps = ["MD-VJ (Mac)", "MD-VJ (iPad)", "MD-ONE (iPad)", "MD-ONE for Resolume", "MD-FARM", "CS-1921", "RP-404", "TC-333", "FX-60HZ", "VE-314", "OS-625", "Preset packs and controller mappings", "Another question"];
+  for (const a of apps) $("app").append(new Option(a));
+  const asked = (new URLSearchParams(location.search).get("app") || "").toLowerCase();
+  if (asked) $("app").value = apps.find(a => a.toLowerCase() === asked) || apps.find(a => a.toLowerCase().startsWith(asked)) || apps[0];
+  if (self !== top) document.body.classList.add("in");
+  const mail = () => {
+    const v = id => $(id).value.trim();
+    return { subject: `${v("app")}: ${v("about")}`, body: `${v("text")}\n\n--\n${v("name") ? "Name: " + v("name") + "\n" : ""}App: ${v("app")}\nVersion and system: ${v("version") || "not given"}` };
+  };
+  const ready = () => { if ($("text").value.trim()) return true; $("say").textContent = "Please write your message first."; $("text").focus(); return false; };
+  const open = (address, where) => { const a = document.createElement("a"); a.href = address; a.target = where; a.rel = "noopener"; document.body.append(a); a.click(); a.remove(); };
+  $("f").onsubmit = e => {
+    e.preventDefault();
+    if (!ready()) return;
+    const m = mail();
+    open(`mailto:${to}?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.body)}`, "_top");
+    $("say").textContent = "Your mail app opens with the message. If nothing opens, use Gmail or copy the message.";
+  };
+  $("gmail").onclick = () => {
+    if (!ready()) return;
+    const m = mail();
+    open(`https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.body)}`, "_blank");
+    $("say").textContent = "Gmail opens in a new tab. Press Send there.";
+  };
+  $("copy").onclick = async () => {
+    if (!ready()) return;
+    const m = mail(), all = `To: ${to}\nSubject: ${m.subject}\n\n${m.body}`;
+    try { await navigator.clipboard.writeText(all); }
+    catch { const t = document.createElement("textarea"); t.value = all; document.body.append(t); t.select(); document.execCommand("copy"); t.remove(); }
+    $("say").textContent = "Copied, with the address. Paste it into a new mail.";
+  };
+</script>
+</body>
+</html>
