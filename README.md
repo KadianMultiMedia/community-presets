@@ -15,6 +15,10 @@ Preset packs shared by users of MilkFarm, for use with MilkDeck VJ.
 
 The mash-up packs are built from community presets by other authors, who are named in each pack's `PACK.txt`. The two community sets hold other authors' presets unchanged, with the authors named in the file names where the files name them; 621 presets are in both sets. The authors' terms were not checked, and they were not asked.
 
+## Controller mappings
+
+Ready-made MIDI mappings for MD-VJ, with a PDF guide for each of 60 controllers: see the [list](mappings/README.md) or the [page](https://kadianmultimedia.github.io/community-presets/mappings.html). MD-VJ reads `mappings/index.json` for its PRE-MAPPED CONTROLLERS card.
+
 ## How it works
 
 - `index.json` lists the published packs.

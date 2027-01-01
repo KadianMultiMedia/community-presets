@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Controller mappings for MD-VJ</title>
+<meta name="description" content="Ready-made MIDI mappings for MD-VJ and a PDF guide for each of 60 controllers, from Akai APC and Korg nano to Novation Launchpad.">
+<meta name="claude:search" content="A download page for MD-VJ controller mappings. Search 60 MIDI controllers, see whether each is ready, needs a check or needs setting up, download its mapping file and open its PDF guide. Ends with advice on using several controllers at once.">
+<link rel="stylesheet" href="player/style.css">
+<style>
+html,body{height:auto}
+main{display:block;background:var(--bg);border-bottom:0}
+.wrap{max-width:1180px;margin:0 auto;padding:22px 20px 40px;display:grid;gap:26px}
+.tools{padding:0}
+.tools select{flex:0 1 210px}
+#count{color:var(--dim);font-size:14px}
+table{width:100%;border-collapse:collapse}
+caption{text-align:left;color:var(--dim);font-size:14px;padding-bottom:8px}
+th{font-size:14px;color:var(--dim);font-weight:600;text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line)}
+td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:middle}
+td b{display:block;line-height:1.3}
+td small{color:var(--dim);font-size:14px}
+td:last-child{white-space:nowrap;text-align:right;padding-right:0}
+td a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:7px;background:var(--raise);color:var(--ink);text-decoration:none;margin-left:6px}
+td a:hover{border-color:var(--dim)}
+td a.main{background:var(--a);border-color:var(--a);color:var(--onfill)}
+.state{display:inline-block;font-size:14px;font-weight:650;padding:3px 9px;border-radius:5px;white-space:nowrap;color:var(--onfill);background:#7fd08a}
+.state.check{background:#f2c94c}
+.state.setup{background:#f08fb4}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px 40px}
+.cols section{background:none;gap:10px}
+.cols p,.cols li{max-width:65ch}
+ol,ul{margin:0;padding-left:22px;display:grid;gap:8px}
+@media(max-width:760px){
+  thead{display:none}
+  tr{display:grid;grid-template-columns:1fr auto;gap:8px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
+  td{padding:0;border:0}
+  td.lights{display:none}
+  td:last-child{grid-column:1/-1;text-align:left;display:flex;gap:8px}
+  td a{margin:0;flex:1;justify-content:center}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Controller mappings</h1>
+  <p>For MD-VJ 1.3.1 or later. A mapping file and a PDF guide for each controller.</p>
+  <nav aria-label="Sections">
+    <a href="./">Preset packs</a>
+    <a href="mappings.html" aria-current="page">Controller mappings</a>
+  </nav>
+</header>
+<main>
+<div class="wrap">
+  <div>
+    <div class="tools">
+      <input id="find" type="search" placeholder="Search controllers" aria-label="Search controllers" autocomplete="off">
+      <select id="state" aria-label="Status">
+        <option value="">Every status</option><option>READY</option><option>CHECK</option><option>SET UP</option>
+      </select>
+    </div>
+    <p id="count" aria-live="polite" style="padding:10px 0"></p>
+    <table>
+      <thead><tr><th scope="col">Controller</th><th scope="col">Status</th><th scope="col">Lights</th><th scope="col"><span hidden>Files</span></th></tr></thead>
+      <tbody id="rows"><tr><td>Loading the list…</td></tr></tbody>
+    </table>
+  </div>
+  <div class="cols">
+    <section>
+      <h2>What the status means</h2>
+      <p><span class="state">READY</span> Works with the controller's factory settings. The numbers come from a published source.</p>
+      <p><span class="state check">CHECK</span> Some numbers could not be confirmed. Compare them with LAST on the MIDI &amp; DATA tab first.</p>
+      <p><span class="state setup">SET UP</span> Enter the numbers from the guide in the controller once.</p>
+      <p class="note">None of these mappings has been tried on the real controller yet. Reports are welcome: KiDKADiAN@GMAiL.COM</p>
+    </section>
+    <section>
+      <h2>Load one in MD-VJ</h2>
+      <ol>
+        <li>Open the MIDI &amp; DATA tab.</li>
+        <li>In a version with the PRE-MAPPED CONTROLLERS card, choose the controller there and press IMPORT. Nothing needs downloading here.</li>
+        <li>In an older version, download the mapping, press EXPORT under MIDI SETTINGS FILE to keep what you have, then IMPORT.</li>
+      </ol>
+      <p class="note">IMPORT under MIDI SETTINGS FILE replaces your MIDI, audio, beat, accent and key mappings.</p>
+    </section>
+    <section>
+      <h2>Using several controllers</h2>
+      <ul>
+        <li>MD-VJ listens to the channel and the number, not to the name of the controller. Two controllers that send the same message move the same control.</li>
+        <li>Give every controller a MIDI channel of its own. Most of these files use channel 1; CHANNEL on the card moves a mapping to the channel you set on the controller.</li>
+        <li>Load the main controller first, and the next one with KEEP MY MAPPINGS on.</li>
+        <li>Give each controller one job: one for the decks, one for effects, one for launching presets.</li>
+        <li>Export your settings once everything works.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Quick start posters</h2>
+      <p>Every controller on one page each, to print and keep beside the desk.</p>
+      <p><a href="mappings/posters/MD-VJ%20Quick%20Start%20Poster%20Set%20Part%201%20of%202%20v1.1.pdf">Poster set, part 1 (PDF, 4.8 MB)</a></p>
+      <p><a href="mappings/posters/MD-VJ%20Quick%20Start%20Poster%20Set%20Part%202%20of%202%20v1.1.pdf">Poster set, part 2 (PDF, 4.4 MB)</a></p>
+    </section>
+  </div>
+</div>
+</main>
+<footer>
+  <a href="https://github.com/KadianMultiMedia/community-presets/tree/main/mappings">Mappings on GitHub</a>
+  <span>Product names belong to their makers, who have no part in these mappings.</span>
+</footer>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const size = n => n >= 1e6 ? (n / 1e6).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1e3)) + ' KB';
+const link = path => path.split('/').map(encodeURIComponent).join('/');
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+let list = [];
+function draw() {
+  const words = $('find').value.toLowerCase().split(/\s+/).filter(Boolean), state = $('state').value;
+  const some = list.filter(m => (!state || m.status === state) && words.every(w => m.name.toLowerCase().includes(w)));
+  $('count').textContent = some.length === list.length ? list.length + ' controllers' : some.length + ' of ' + list.length + ' controllers';
+  $('rows').replaceChildren(...some.map(m => {
+    const tr = el('tr'), name = el('td'), st = el('td'), files = el('td');
+    name.append(el('b', '', m.name), el('small', '', m.controls + ' controls' + (m.launchingPads ? ', plus pads that launch presets' : '')));
+    st.append(el('span', 'state' + (m.status === 'CHECK' ? ' check' : m.status === 'SET UP' ? ' setup' : ''), m.status));
+    const map = el('a', 'main', 'Mapping'), guide = el('a', '', 'Guide (PDF)');
+    map.href = link(m.file); map.download = m.file.split('/').pop(); map.title = size(m.bytes); map.setAttribute('aria-label', 'Download the mapping for ' + m.name);
+    guide.href = link(m.guide); guide.title = size(m.guideBytes); guide.setAttribute('aria-label', 'PDF guide for ' + m.name);
+    files.append(map, guide);
+    tr.append(name, st, el('td', 'lights', m.lights === 'yes' ? 'Yes' : m.lights === 'no' ? 'No' : 'Launching pads only'), files);
+    return tr;
+  }));
+  if (!some.length) { const tr = el('tr'); tr.append(el('td', '', 'No controller matches.')); $('rows').append(tr); }
+}
+fetch('mappings/index.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { list = d.mappings; draw(); })
+  .catch(() => { $('rows').replaceChildren(el('tr')); $('rows').firstChild.append(el('td', '', 'The list could not be loaded. Reload the page to try again.')); });
+$('find').oninput = $('state').onchange = draw;
+</script>
+</body>
+</html>
