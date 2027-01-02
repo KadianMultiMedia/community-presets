@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "avs-master-set",
+      "name": "AVS Master Set",
+      "author": "The Winamp AVS community",
+      "licence": "Not stated: the authors' own terms",
+      "description": "8,762 working presets for Winamp's AVS, each once, rated with stars and sorted into 27 folders, with their pictures.",
+      "presets": 8762,
+      "url": "https://raw.githubusercontent.com/KadianMultiMedia/community-presets/main/avs/avs-master-set.zip",
+      "sha256": "27ed32d2718f2b815ff02bf622f13167ec2a40e24fcedd5c4e81d155b5856140",
+      "bytes": 12697683,
+      "added": "2027-01-01"
+    }
+  ]
+}
